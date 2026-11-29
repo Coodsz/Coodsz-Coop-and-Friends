@@ -86,6 +86,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [AI Influence](https://steamcommunity.com/sharedfiles/filedetails/?id=3584621421) | Not checked yet |  |  |  |  |
 | [AI Personalities](https://www.nexusmods.com/mountandblade2bannerlord/mods/6725) | Not checked yet |  |  |  |  |
 | [AI Values Life](https://www.nexusmods.com/mountandblade2bannerlord/mods/481) | Not checked yet |  |  |  |  |
+| AIKickNBash | Not checked yet | 1 works, 0 broken | 2026-11-27 |  |  |
 | AIValuesLife | Not checked yet | 1 works, 0 broken | 2026-10-28 |  |  |
 | [Alive Scenes](https://www.nexusmods.com/mountandblade2bannerlord/mods/8138) | Not checked yet | 1 works, 0 broken | 2026-11-13 | v0.1.6 | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. |
 | [Allegiance Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2886206108) | Not checked yet |  |  |  |  |
@@ -128,7 +129,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Bandit Variety](https://www.nexusmods.com/mountandblade2bannerlord/mods/3041) | Not checked yet |  |  |  |  |
 | [Banks of Calradia](https://steamcommunity.com/sharedfiles/filedetails/?id=3596556635) | Not checked yet |  |  |  |  |
 | [Banner Editor](https://www.nexusmods.com/mountandblade2bannerlord/mods/4944) | Not checked yet |  |  |  |  |
-| [Banner Fix](https://www.nexusmods.com/mountandblade2bannerlord/mods/4600) | Not checked yet | 2 works, 0 broken | 2026-11-25 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Load it before Raise your Banner. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [Banner Fix](https://www.nexusmods.com/mountandblade2bannerlord/mods/4600) | Not checked yet | 3 works, 0 broken | 2026-11-27 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Load it before Raise your Banner. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [BannerColorPersistence with BannerPaste](https://steamcommunity.com/sharedfiles/filedetails/?id=2875642325) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Banner colors only last for the session. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
 | BannerCraft | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Fast clicks can desync materials. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [BannerEditor Enhancer](https://www.nexusmods.com/mountandblade2bannerlord/mods/8) | Not checked yet |  |  |  |  |
@@ -206,6 +207,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Camp Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3627110143) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Runs in Coop; not fully tested. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Caravans Give Trade XP](https://www.nexusmods.com/mountandblade2bannerlord/mods/907) | Not checked yet |  |  |  |  |
 | [Carrier - Banners and Torches](https://www.nexusmods.com/mountandblade2bannerlord/mods/3354) | Not checked yet |  |  |  |  |
+| Cavalry Charge AI | Not checked yet | 1 works, 0 broken | 2026-11-27 |  |  |
 | [CC's Banners](https://steamcommunity.com/sharedfiles/filedetails/?id=2877445271) | Not checked yet | 1 works, 0 broken | 2026-11-26 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Change Settlement Culture](https://www.nexusmods.com/mountandblade2bannerlord/mods/510) | Not checked yet |  |  |  |  |
 | [Changing Culture](https://www.nexusmods.com/mountandblade2bannerlord/mods/2453) | Not checked yet |  |  |  |  |
@@ -241,7 +243,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [COOP Server Settings Lock](https://steamcommunity.com/sharedfiles/filedetails/?id=3794802607) | Not checked yet | 1 works, 0 broken | 2026-10-29 | v0.1.6 | Retired and not needed. By S1MA$H. It is gone from the Workshop, Nexus and ModDB and is no longer part of the Coodsz setup. Coop checks that the host and the players load the same mods, so the host and every player turn it off together. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager. Source: Coodsz, 2026-10-29. |
 | [CoopModPatch](https://steamcommunity.com/sharedfiles/filedetails/?id=3786391685) | Not checked yet | 3 works, 3 broken | 2026-11-28 | v0.1.6 | Legacy patch for Improved Garrisons, Settlement Culture Drift and My Little Warband. Used on Coop 0.1.5 and 0.1.6. The Coodsz Coop compatibility pack for 0.1.8 is in development. |
 | [Courier](https://www.nexusmods.com/mountandblade2bannerlord/mods/9048) | Not checked yet |  |  |  |  |
-| CourierMessenger | Not checked yet | 1 works, 0 broken | 2026-11-25 |  |  |
+| CourierMessenger | Not checked yet | 2 works, 0 broken | 2026-11-27 |  |  |
 | Crafting Order Indicator | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Crafting Piece Sorter](https://www.nexusmods.com/mountandblade2bannerlord/mods/6961) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Crafting Tier Indicator | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
@@ -287,6 +289,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [EOE Horse Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=3381125189) | Not checked yet |  |  |  |  |
 | [EOE Weaponry](https://steamcommunity.com/sharedfiles/filedetails/?id=3381128526) | Not checked yet |  |  |  |  |
 | [EOE_Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=3372040868) | Not checked yet |  |  |  |  |
+| EpicSieges | Not checked yet | 1 works, 0 broken | 2026-11-27 |  |  |
 | [Equip Best Item](https://www.nexusmods.com/mountandblade2bannerlord/mods/369) | Not checked yet |  |  |  |  |
 | [Europe Campaign Map](https://www.nexusmods.com/mountandblade2bannerlord/mods/3758) | Not checked yet |  |  |  |  |
 | [Execution Adjuster](https://steamcommunity.com/sharedfiles/filedetails/?id=3268203914) | Not checked yet |  |  |  |  |
@@ -340,7 +343,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [HotScenes](https://www.nexusmods.com/mountandblade2bannerlord/mods/10103) | Not checked yet |  |  |  |  |
 | [Houses of Calradia](https://www.nexusmods.com/mountandblade2bannerlord/mods/2174) | Not checked yet |  |  |  |  |
 | [I Don't Care - Campaign Log Filter](https://steamcommunity.com/sharedfiles/filedetails/?id=2875076661) | Not checked yet |  |  |  |  |
-| [Immersive Battlefields](https://www.nexusmods.com/mountandblade2bannerlord/mods/4633) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Battle looks only. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [Immersive Battlefields](https://www.nexusmods.com/mountandblade2bannerlord/mods/4633) | Not checked yet | 1 works, 0 broken | 2026-11-27 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Battle looks only. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Immersive Storms](https://steamcommunity.com/sharedfiles/filedetails/?id=3626222686) | Not checked yet |  |  |  |  |
 | [Improve the Economy](https://steamcommunity.com/sharedfiles/filedetails/?id=3457854001) | Not checked yet |  |  |  |  |
 | [Improved Camels](https://steamcommunity.com/sharedfiles/filedetails/?id=2883767340) | Not checked yet |  |  |  |  |
@@ -450,7 +453,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Player Governor](https://steamcommunity.com/sharedfiles/filedetails/?id=2945241650) | Not checked yet |  |  |  |  |
 | [Player Selection Switch](https://www.nexusmods.com/mountandblade2bannerlord/mods/6522) | Not checked yet |  |  |  |  |
 | [Player Settlement](https://steamcommunity.com/sharedfiles/filedetails/?id=3720376888) | Not checked yet | 1 works, 1 broken | 2026-11-01 | v0.1.6 | Legacy Coop setup. Support on 0.1.8 is unverified. Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Works in Coop with PSCoopBridge and Agriculture Estate on the server and every player. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
-| [POC color randomizer mod](https://www.nexusmods.com/mountandblade2bannerlord/mods/792) | Not checked yet |  |  |  |  |
+| [POC color randomizer mod](https://www.nexusmods.com/mountandblade2bannerlord/mods/792) | Not checked yet | 1 works, 0 broken | 2026-11-27 |  |  |
 | [Pregnancy Control Continued](https://www.nexusmods.com/mountandblade2bannerlord/mods/5478) | Not checked yet |  |  |  |  |
 | Procedural Scenes | Not checked yet | 0 works, 2 broken | 2026-11-24 |  |  |
 | [Project Korea](https://steamcommunity.com/sharedfiles/filedetails/?id=2980304763) | Not checked yet |  |  |  |  |
@@ -458,8 +461,8 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | Proven Steel patch | Not checked yet |  |  |  | Coop patch by mushymushymosh for Proven Steel, posted on the Coop Discord (Coop 0.1.6 thread). Load it below Proven Steel. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | [PSCoopBridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3806860145) | Not checked yet | 1 works, 0 broken | 2026-11-13 | v0.1.6 | Legacy bridge for Player Settlement and Agriculture Estate, made for older Coop releases. Support for Coop 0.1.8 is unverified. |
 | [Quick Nearby Tournaments](https://steamcommunity.com/sharedfiles/filedetails/?id=2910268800) | Not checked yet | 2 works, 0 broken | 2026-11-25 |  |  |
-| [Raise your Banner](https://www.nexusmods.com/mountandblade2bannerlord/mods/3253) | Not checked yet | 2 works, 0 broken | 2026-11-25 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Load Banner Fix before it. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Might crash when another party joins a battle in progress (not confirmed). Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
-| [Raise your Torch](https://www.nexusmods.com/mountandblade2bannerlord/mods/3289) | Not checked yet | 2 works, 0 broken | 2026-11-25 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Battle looks only. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Might crash when another party joins a battle in progress (not confirmed). Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
+| [Raise your Banner](https://www.nexusmods.com/mountandblade2bannerlord/mods/3253) | Not checked yet | 3 works, 0 broken | 2026-11-27 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Load Banner Fix before it. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Might crash when another party joins a battle in progress (not confirmed). Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
+| [Raise your Torch](https://www.nexusmods.com/mountandblade2bannerlord/mods/3289) | Not checked yet | 3 works, 0 broken | 2026-11-27 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Battle looks only. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Might crash when another party joins a battle in progress (not confirmed). Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
 | [Ralf's Recruiter](https://www.nexusmods.com/mountandblade2bannerlord/mods/575) | Not checked yet |  |  |  |  |
 | [Ramsay's Stuff](https://www.nexusmods.com/mountandblade2bannerlord/mods/3494) | Not checked yet |  |  |  |  |
 | [Random Bodies](https://www.nexusmods.com/mountandblade2bannerlord/mods/5168) | Not checked yet |  |  |  |  |
@@ -471,7 +474,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Realistic Combat Adjustments](https://www.nexusmods.com/mountandblade2bannerlord/mods/7116) | Not checked yet |  |  |  |  |
 | [Realistic Combat Sounds](https://www.nexusmods.com/mountandblade2bannerlord/mods/3765) | Not checked yet |  |  |  |  |
 | [Realistic Practical Holsters](https://www.nexusmods.com/mountandblade2bannerlord/mods/5935) | Not checked yet |  |  |  |  |
-| [Realistic Weather](https://steamcommunity.com/sharedfiles/filedetails/?id=2862531759) | Not checked yet | 1 works, 0 broken | 2026-11-01 |  |  |
+| [Realistic Weather](https://steamcommunity.com/sharedfiles/filedetails/?id=2862531759) | Not checked yet | 2 works, 0 broken | 2026-11-27 |  |  |
 | [Rebuild Looted Villages Redux](https://www.nexusmods.com/mountandblade2bannerlord/mods/6304) | Not checked yet |  |  |  |  |
 | [Recruit Everyone](https://steamcommunity.com/sharedfiles/filedetails/?id=2875837088) | Not checked yet |  |  |  |  |
 | [Recruit Exiled Clans](https://steamcommunity.com/sharedfiles/filedetails/?id=3618730894) | Not checked yet |  |  |  |  |
@@ -507,11 +510,14 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Settlement Icons](https://www.nexusmods.com/mountandblade2bannerlord/mods/429) | Not checked yet |  |  |  |  |
 | [Settlement Icons - Redesign](https://www.nexusmods.com/mountandblade2bannerlord/mods/2717) | Not checked yet |  |  |  |  |
 | Settlement Map | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| SettlementMap | Not checked yet | 1 works, 0 broken | 2026-11-27 |  |  |
 | [Shadow Tweaks](https://www.nexusmods.com/mountandblade2bannerlord/mods/7259) | Not checked yet |  |  |  |  |
 | [Shields - They Block Things](https://www.nexusmods.com/mountandblade2bannerlord/mods/3729) | Not checked yet |  |  |  |  |
 | [Shokuho - Dreams of Legends](https://steamcommunity.com/sharedfiles/filedetails/?id=3648244233) | Not checked yet |  |  |  |  |
 | [Shokuho - Text Patch](https://steamcommunity.com/sharedfiles/filedetails/?id=3530170831) | Not checked yet |  |  |  |  |
 | [Show Skill Limit](https://www.nexusmods.com/mountandblade2bannerlord/mods/9209) | Not checked yet |  |  |  |  |
+| SiegeAIFix | Not checked yet | 1 works, 0 broken | 2026-11-27 |  |  |
+| SiegeEngines_Extended_Vanilla+ | Not checked yet | 1 works, 0 broken | 2026-11-27 |  |  |
 | [Simple Bank](https://steamcommunity.com/sharedfiles/filedetails/?id=2886479768) | Not checked yet |  |  |  |  |
 | [Simple RTS Camera](https://steamcommunity.com/sharedfiles/filedetails/?id=2875187184) | Not checked yet |  |  |  |  |
 | [SimpleRegen](https://steamcommunity.com/sharedfiles/filedetails/?id=3162631292) | Not checked yet |  |  |  |  |
@@ -621,4 +627,4 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Zweihander and Claymore](https://steamcommunity.com/sharedfiles/filedetails/?id=2913601276) | Not checked yet | 1 works, 0 broken | 2026-11-01 |  |  |
 | [zzy.ExtraLevelUp](https://steamcommunity.com/sharedfiles/filedetails/?id=2875931856) | Not checked yet |  |  |  |  |
 
-588 mods.
+594 mods.
