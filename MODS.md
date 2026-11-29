@@ -503,7 +503,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [ScatterAroundExpanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2878964722) | Not checked yet |  |  |  |  |
 | [Scipio The Centurion](https://steamcommunity.com/sharedfiles/filedetails/?id=2893589193) | Not checked yet |  |  |  |  |
 | [Sell all but stop at zero](https://steamcommunity.com/sharedfiles/filedetails/?id=2907309923) | Not checked yet |  |  |  |  |
-| [Separatism](https://steamcommunity.com/sharedfiles/filedetails/?id=2890977393) | Not checked yet |  |  |  |  |
+| [Separatism](https://steamcommunity.com/sharedfiles/filedetails/?id=2890977393) | Not checked yet | 1 works, 0 broken | 2026-11-28 |  |  |
 | [Serve as Soldier](https://www.nexusmods.com/mountandblade2bannerlord/mods/3242) | Not checked yet |  |  |  |  |
 | [Settlement Culture Changer](https://www.nexusmods.com/mountandblade2bannerlord/mods/2768) | Not checked yet |  |  |  |  |
 | [Settlement Culture Drift](https://steamcommunity.com/sharedfiles/filedetails/?id=3777470096) | Not checked yet | 1 works, 0 broken | 2026-10-26 | v0.1.6 | Legacy Coop setup. Support on 0.1.8 is unverified. Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
@@ -551,7 +551,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Tier 7 Troop Unlocker](https://www.nexusmods.com/mountandblade2bannerlord/mods/4205) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Seems to work; troop stats can look odd. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [TodayWeFeast](https://steamcommunity.com/sharedfiles/filedetails/?id=2880159950) | Not checked yet |  |  |  |  |
 | [TOR Artillery Patcher](https://steamcommunity.com/sharedfiles/filedetails/?id=3723975221) | Not checked yet |  |  |  |  |
-| [Total War Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3404180590) | Not checked yet |  |  |  |  |
+| [Total War Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3404180590) | Not checked yet | 1 works, 0 broken | 2026-11-28 |  |  |
 | [Tournament Prize Scaling](https://steamcommunity.com/sharedfiles/filedetails/?id=3695836576) | Not checked yet |  |  |  |  |
 | [Tournaments Give Full XP](https://steamcommunity.com/sharedfiles/filedetails/?id=2875313806) | Not checked yet |  |  |  |  |
 | [Tournaments XPanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2892151112) | Not checked yet | 0 works, 1 broken | 2026-10-25 |  |  |
