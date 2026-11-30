@@ -207,7 +207,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Camp Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3627110143) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Runs in Coop; not fully tested. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Caravans Give Trade XP](https://www.nexusmods.com/mountandblade2bannerlord/mods/907) | Not checked yet |  |  |  |  |
 | [Carrier - Banners and Torches](https://www.nexusmods.com/mountandblade2bannerlord/mods/3354) | Not checked yet |  |  |  |  |
-| Cavalry Charge AI | Not checked yet | 1 works, 0 broken | 2026-11-27 |  |  |
+| Cavalry Charge AI | Not checked yet | 2 works, 0 broken | 2026-11-29 |  |  |
 | [CC's Banners](https://steamcommunity.com/sharedfiles/filedetails/?id=2877445271) | Not checked yet | 1 works, 0 broken | 2026-11-26 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Change Settlement Culture](https://www.nexusmods.com/mountandblade2bannerlord/mods/510) | Not checked yet |  |  |  |  |
 | [Changing Culture](https://www.nexusmods.com/mountandblade2bannerlord/mods/2453) | Not checked yet |  |  |  |  |
