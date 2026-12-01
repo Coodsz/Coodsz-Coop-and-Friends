@@ -42,7 +42,7 @@
   //   It also writes MODS.md in the repository root, the readable page of this list (the tools' Full mod list link).
   "mods": [
     { "id": "MBGA_AchievementEnabler", "name": "Achievement Enabler", "status": "Unknown", "works": 1, "broken": 0, "lastReport": "2026-11-05", "testedWith": ["Bannerlord.CCsBanners","DismembermentPlus","ProvenSteel","swadian armoury","TournamentTracker"] },
-    { "id": "Achievement Unblocker", "name": "Achievement Unblocker", "status": "Unknown", "nexus": 4587, "category": "Utility", "works": 0, "broken": 0, "idGuess": true },
+    { "id": "AchievementUnblocker", "name": "Achievement Unblocker", "status": "Unknown", "nexus": 4587, "category": "Utility", "works": 1, "broken": 0, "lastReport": "2026-11-30", "testedWith": ["RBM"] },
     { "id": "Adjustable Bandits", "name": "Adjustable Bandits", "status": "Unknown", "workshop": "2896450980", "nexus": 6599, "category": "Gameplay", "works": 0, "broken": 0, "idGuess": true },
     { "id": "sy.AdjustableLeveling", "name": "Adjustable Leveling", "status": "Unknown", "workshop": "2896410558", "category": "Utility", "works": 1, "broken": 0, "lastReport": "2026-11-23" },
     { "id": "Adonnay's Exotic Weaponry", "name": "Adonnay's Exotic Weaponry", "status": "Unknown", "workshop": "2875503961", "nexus": 2620, "category": "Items", "works": 0, "broken": 0, "idGuess": true },
