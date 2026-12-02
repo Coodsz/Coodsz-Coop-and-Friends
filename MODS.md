@@ -159,6 +159,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [BattleSize Resized](https://www.nexusmods.com/mountandblade2bannerlord/mods/8177) | Not checked yet |  |  |  |  |
 | [Beards Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2933297952) | Not checked yet |  |  |  |  |
 | [Bellum Civile](https://www.nexusmods.com/mountandblade2bannerlord/mods/10609) | Not checked yet |  |  |  |  |
+| Ben's Armory | Not checked yet | 1 works, 0 broken | 2026-12-01 |  |  |
 | [Ben's Ultimate Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=3769870741) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. If a player crashes on start, delete the mod's Shaders folder on that PC. With RBM, use the matching RBM patch. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Better Attribute Points](https://www.nexusmods.com/mountandblade2bannerlord/mods/6269) | Not checked yet |  |  |  |  |
 | [Better Attributes](https://www.nexusmods.com/mountandblade2bannerlord/mods/3434) | Not checked yet |  |  |  |  |
@@ -237,6 +238,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Clan Armies](https://steamcommunity.com/sharedfiles/filedetails/?id=3618752412) | Not checked yet |  |  |  |  |
 | [Commander](https://steamcommunity.com/sharedfiles/filedetails/?id=3670027574) | Not checked yet |  |  |  |  |
 | [Community Patch](https://www.nexusmods.com/mountandblade2bannerlord/mods/186) | Not checked yet |  |  |  |  |
+| Companion Autonomy | Not checked yet | 1 works, 0 broken | 2026-12-01 |  |  |
 | [Companions Limit UnLock](https://steamcommunity.com/sharedfiles/filedetails/?id=3310745531) | Not checked yet |  |  |  |  |
 | [Complex Characters](https://www.nexusmods.com/mountandblade2bannerlord/mods/7565) | Not checked yet |  |  |  |  |
 | [Control Your Allies After Death](https://www.nexusmods.com/mountandblade2bannerlord/mods/407) | Not checked yet |  |  |  |  |
@@ -628,4 +630,4 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Zweihander and Claymore](https://steamcommunity.com/sharedfiles/filedetails/?id=2913601276) | Not checked yet | 1 works, 0 broken | 2026-11-01 |  |  |
 | [zzy.ExtraLevelUp](https://steamcommunity.com/sharedfiles/filedetails/?id=2875931856) | Not checked yet |  |  |  |  |
 
-595 mods.
+597 mods.
