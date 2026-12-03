@@ -378,6 +378,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Leave on Click](https://steamcommunity.com/sharedfiles/filedetails/?id=2875194175) | Not checked yet |  |  |  |  |
 | Legend Training Arena | Not checked yet |  |  | v0.1.6 | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. By Sannech, made for Bannerlord 1.4.8 and Coop 0.1.6. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | [Legionaires Throw Pila](https://steamcommunity.com/sharedfiles/filedetails/?id=2888899050) | Not checked yet |  |  |  |  |
+| Limitless | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
 | [LimitlessMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=3031250038) | Not checked yet |  |  |  |  |
 | Lively Animations | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Not fully synced between players, and the server can take 30 minutes or more to start. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
 | [LogRaam's Full Body Sliders](https://www.nexusmods.com/mountandblade2bannerlord/mods/2045) | Not checked yet |  |  |  |  |
@@ -602,6 +603,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Vlandian Steel Items](https://steamcommunity.com/sharedfiles/filedetails/?id=2925617885) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. If a player crashes on start, delete the mod's Shaders folder on that PC. With RBM, use the matching RBM patch. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Vlandian Steel Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=2925571754) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. If a player crashes on start, delete the mod's Shaders folder on that PC. With RBM, use the matching RBM patch. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [War Cry War Horn Order Horns](https://steamcommunity.com/sharedfiles/filedetails/?id=2875897269) | Not checked yet |  |  |  |  |
+| War Sails Expanded | Not checked yet | 0 works, 1 broken | 2026-12-03 |  |  |
 | [Warband Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3620409764) | Not checked yet |  |  |  |  |
 | [Warbandlord](https://steamcommunity.com/sharedfiles/filedetails/?id=2882370524) | Not checked yet |  |  |  |  |
 | [Warlord Pack](https://www.nexusmods.com/mountandblade2bannerlord/mods/5655) | Not checked yet |  |  |  |  |
@@ -630,4 +632,4 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Zweihander and Claymore](https://steamcommunity.com/sharedfiles/filedetails/?id=2913601276) | Not checked yet | 1 works, 0 broken | 2026-11-01 |  |  |
 | [zzy.ExtraLevelUp](https://steamcommunity.com/sharedfiles/filedetails/?id=2875931856) | Not checked yet |  |  |  |  |
 
-597 mods.
+599 mods.
