@@ -35,6 +35,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | The Age of Men (TAOM) | Works |  |  | v0.1.8 | Works with the separate Coodsz TAOM Tools v1.2.18 or newer on Bannerlord 1.5.7. Use TAOM 2.0.41 or newer and its matching compatibility module. |
 | [Better Exception Window](https://steamcommunity.com/sharedfiles/filedetails/?id=2875478172) | Client only |  |  |  | Worked in the Realm of Thrones test. A client crash window; Coop 0.1.8 on Bannerlord 1.5.7 still needs its own test. |
 | [Xorberax's Legacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2875138158) | Client only | 1 works, 1 broken | 2026-10-28 | v0.1.6 | Its code crashes a dedicated server, so the server keeps it in the list with its code off. Players keep it on. Turn off Unit Training and Scholars in MCM. Banking needs Nuggets' Bank patch; without it turn Banking off. Patch available: Nuggets' Agriculture Estate and Xorberax Bank patch. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
+| Cavalry Charge AI | Reported working | 3 works, 0 broken | 2026-12-02 |  |  |
 | Artems Hunts | Broken |  |  | v0.1.6 | Broken in Coop; animal parties break. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Banner Kings](https://www.nexusmods.com/mountandblade2bannerlord/mods/3826) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Banner Kings Cultures Expanded](https://www.nexusmods.com/mountandblade2bannerlord/mods/6268) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
@@ -49,7 +50,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Calradia Expanded Kingdoms](https://www.nexusmods.com/mountandblade2bannerlord/mods/2828) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Calradia Factions Enhanced (CFE)](https://www.nexusmods.com/mountandblade2bannerlord/mods/3762) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [COOP Family](https://steamcommunity.com/sharedfiles/filedetails/?id=3797748062) | Broken |  |  | v0.1.6 | COOP Family by S1MA$H, on Steam Workshop 3797748062, made for Coop 0.1.5. Obsolete on Coop 0.1.6, which has family, birth and aging built in. Leave it and birth or aging mods off. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
-| [Detailed Character Creation](https://steamcommunity.com/sharedfiles/filedetails/?id=2886299887) | Broken |  |  | v0.1.6 | Broken in Coop; companions are not saved and players can change their own character. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [Detailed Character Creation](https://steamcommunity.com/sharedfiles/filedetails/?id=2886299887) | Broken | 1 works, 0 broken | 2026-12-02 | v0.1.6 | Broken in Coop; companions are not saved and players can change their own character. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Empires of Europe 1100](https://steamcommunity.com/sharedfiles/filedetails/?id=2968204274) | Broken | 0 works, 1 broken | 2026-10-24 | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Empires of Europe 1700](https://steamcommunity.com/sharedfiles/filedetails/?id=3231544373) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Empires of Europe Americas](https://steamcommunity.com/sharedfiles/filedetails/?id=3655976656) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
@@ -208,7 +209,6 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Camp Menu](https://steamcommunity.com/sharedfiles/filedetails/?id=3627110143) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Runs in Coop; not fully tested. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Caravans Give Trade XP](https://www.nexusmods.com/mountandblade2bannerlord/mods/907) | Not checked yet |  |  |  |  |
 | [Carrier - Banners and Torches](https://www.nexusmods.com/mountandblade2bannerlord/mods/3354) | Not checked yet |  |  |  |  |
-| Cavalry Charge AI | Not checked yet | 2 works, 0 broken | 2026-11-29 |  |  |
 | [CC's Banners](https://steamcommunity.com/sharedfiles/filedetails/?id=2877445271) | Not checked yet | 1 works, 0 broken | 2026-11-26 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Change Settlement Culture](https://www.nexusmods.com/mountandblade2bannerlord/mods/510) | Not checked yet |  |  |  |  |
 | [Changing Culture](https://www.nexusmods.com/mountandblade2bannerlord/mods/2453) | Not checked yet |  |  |  |  |
@@ -236,6 +236,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [CJ's Starting Gear](https://steamcommunity.com/sharedfiles/filedetails/?id=2884793525) | Not checked yet |  |  |  |  |
 | [CJ's Vanilla Items](https://steamcommunity.com/sharedfiles/filedetails/?id=2885428909) | Not checked yet |  |  |  |  |
 | [Clan Armies](https://steamcommunity.com/sharedfiles/filedetails/?id=3618752412) | Not checked yet |  |  |  |  |
+| Clan Tier Expanded | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
 | [Commander](https://steamcommunity.com/sharedfiles/filedetails/?id=3670027574) | Not checked yet |  |  |  |  |
 | [Community Patch](https://www.nexusmods.com/mountandblade2bannerlord/mods/186) | Not checked yet |  |  |  |  |
 | Companion Autonomy | Not checked yet | 1 works, 0 broken | 2026-12-01 |  |  |
@@ -265,7 +266,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Diplomacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2881380744) | Not checked yet | 1 works, 1 broken | 2026-11-28 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Known issues, the fork too. Use Coodsz's Diplomacy.CoopCompat right after it on the server and every player. One player saw the vanilla launcher crash with Diplomacy and the patch; mod launchers are fine. Patch available: Diplomacy.CoopCompat. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Diplomacy Coop Compat | Not checked yet | 1 works, 0 broken | 2026-10-26 | v0.1.6 | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Coodsz patch for Diplomacy, comes with the Coodsz tools. Made for Coop 0.1.6. Turns off war exhaustion and messengers in Coop and sends its buttons through the server. Load it right after Diplomacy, on the server and every player. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | [Dismemberment](https://www.nexusmods.com/mountandblade2bannerlord/mods/400) | Not checked yet |  |  |  |  |
-| [Dismemberment (Plus)](https://steamcommunity.com/sharedfiles/filedetails/?id=2875093027) | Not checked yet | 4 works, 0 broken | 2026-11-26 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. The host and every player need the same version. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [Dismemberment (Plus)](https://steamcommunity.com/sharedfiles/filedetails/?id=2875093027) | Not checked yet | 5 works, 0 broken | 2026-12-02 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. The host and every player need the same version. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Distinguished Service](https://steamcommunity.com/sharedfiles/filedetails/?id=2891413076) | Not checked yet |  |  |  |  |
 | [Donate Food To Settlement](https://steamcommunity.com/sharedfiles/filedetails/?id=3669537268) | Not checked yet |  |  |  |  |
 | [Dro's Lighting Improvements](https://www.nexusmods.com/mountandblade2bannerlord/mods/6) | Not checked yet |  |  |  |  |
@@ -279,13 +280,14 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Easy Weapon Pickup](https://steamcommunity.com/sharedfiles/filedetails/?id=3277864687) | Not checked yet |  |  |  |  |
 | [EditLord Troops Inventory Settlement Character Editor](https://www.nexusmods.com/mountandblade2bannerlord/mods/1246) | Not checked yet |  |  |  |  |
 | [Education](https://www.nexusmods.com/mountandblade2bannerlord/mods/5157) | Not checked yet |  |  |  |  |
+| Elite AI Armies | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
 | [Elite Mercenaries](https://steamcommunity.com/sharedfiles/filedetails/?id=2883108405) | Not checked yet |  |  |  |  |
 | [Elite Mercenaries Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2928812888) | Not checked yet |  |  |  |  |
 | [Elite trooper expand](https://steamcommunity.com/sharedfiles/filedetails/?id=2875307298) | Not checked yet |  |  |  |  |
 | [Enable Achievement](https://steamcommunity.com/sharedfiles/filedetails/?id=2880190747) | Not checked yet | 1 works, 0 broken | 2026-11-01 |  |  |
 | [Encyclopedia Extender](https://steamcommunity.com/sharedfiles/filedetails/?id=2875180306) | Not checked yet |  |  |  |  |
-| [Encyclopedia Extender Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=2953564744) | Not checked yet | 1 works, 0 broken | 2026-10-24 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
-| [Encyclopedia Filters Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2916000111) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [Encyclopedia Extender Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=2953564744) | Not checked yet | 2 works, 0 broken | 2026-12-02 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [Encyclopedia Filters Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2916000111) | Not checked yet | 1 works, 0 broken | 2026-12-02 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Enlisted](https://www.nexusmods.com/mountandblade2bannerlord/mods/9193) | Not checked yet |  |  |  |  |
 | [Enter Castle/Town With Horse](https://steamcommunity.com/sharedfiles/filedetails/?id=2883598274) | Not checked yet |  |  |  |  |
 | [EOE Horse Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=3381125189) | Not checked yet |  |  |  |  |
@@ -331,12 +333,14 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Helmet Hair Cover Continued Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2875645009) | Not checked yet |  |  |  |  |
 | [Helmet Hair Cover Continued Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2875645408) | Not checked yet |  |  |  |  |
 | [Helmet Hair Cover Tweaks Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3482852301) | Not checked yet |  |  |  |  |
+| Heraldry Studio - Complete Collection | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
 | [Hideout Player Party Limit Removed](https://www.nexusmods.com/mountandblade2bannerlord/mods/35) | Not checked yet |  |  |  |  |
 | [Hideout Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2879876957) | Not checked yet |  |  |  |  |
 | [High Middle Ages Calradia](https://steamcommunity.com/sharedfiles/filedetails/?id=2917750875) | Not checked yet |  |  |  |  |
 | [Historical Banner Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=2990327671) | Not checked yet | 1 works, 0 broken | 2026-10-25 |  |  |
 | [Historical Name Expansion](https://steamcommunity.com/sharedfiles/filedetails/?id=3115155002) | Not checked yet |  |  |  |  |
 | [Hold Court](https://www.nexusmods.com/mountandblade2bannerlord/mods/5522) | Not checked yet |  |  |  |  |
+| Hold the Line | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
 | [Homesteads](https://www.nexusmods.com/mountandblade2bannerlord/mods/5627) | Not checked yet |  |  |  |  |
 | [Horde Kingdom](https://steamcommunity.com/sharedfiles/filedetails/?id=3676690880) | Not checked yet |  |  |  |  |
 | [Horse Caparisons](https://www.nexusmods.com/mountandblade2bannerlord/mods/2653) | Not checked yet |  |  |  |  |
@@ -350,7 +354,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Improve the Economy](https://steamcommunity.com/sharedfiles/filedetails/?id=3457854001) | Not checked yet |  |  |  |  |
 | [Improved Camels](https://steamcommunity.com/sharedfiles/filedetails/?id=2883767340) | Not checked yet |  |  |  |  |
 | [Improved Camels and Larger Camels](https://steamcommunity.com/sharedfiles/filedetails/?id=2883626855) | Not checked yet |  |  |  |  |
-| [Improved Economy For AI Lords](https://www.nexusmods.com/mountandblade2bannerlord/mods/8698) | Not checked yet |  |  |  |  |
+| [Improved Economy For AI Lords](https://www.nexusmods.com/mountandblade2bannerlord/mods/8698) | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
 | [Improved Garrisons](https://steamcommunity.com/sharedfiles/filedetails/?id=2859265386) | Not checked yet | 3 works, 1 broken | 2026-11-28 | v0.1.5 | Improved Garrisons 4.3.1.0 has a Bannerlord 1.5.7 build. Coop 0.1.8 compatibility is unverified. Older CoopModPatch tests found map desync and repeated garrison wage changes. |
 | [InstantDeath](https://steamcommunity.com/sharedfiles/filedetails/?id=2968906225) | Not checked yet |  |  |  |  |
 | [Internal Diplomacy](https://steamcommunity.com/sharedfiles/filedetails/?id=3413784587) | Not checked yet |  |  |  |  |
@@ -379,6 +383,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | Legend Training Arena | Not checked yet |  |  | v0.1.6 | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. By Sannech, made for Bannerlord 1.4.8 and Coop 0.1.6. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | [Legionaires Throw Pila](https://steamcommunity.com/sharedfiles/filedetails/?id=2888899050) | Not checked yet |  |  |  |  |
 | Limitless | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
+| Limitless Coop Compat | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
 | [LimitlessMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=3031250038) | Not checked yet |  |  |  |  |
 | Lively Animations | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Not fully synced between players, and the server can take 30 minutes or more to start. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
 | Living Calradia | Not checked yet | 0 works, 1 broken | 2026-11-30 |  |  |
@@ -425,7 +430,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [My Little Warband](https://steamcommunity.com/sharedfiles/filedetails/?id=3627538517) | Not checked yet | 0 works, 1 broken | 2026-11-28 | v0.1.7 | Tested on 0.1.7 / 1.4.8, not yet on 0.1.8. The older setup used My Little Warband v1.2.6/1.4.6 and CoopModPatch. Two players verified troop editing and custom recruiting with the former Coop and Friends Server Tool v1.3.13. Actual recruit prices could exceed the price shown. |
 | [Native Female Troops](https://steamcommunity.com/sharedfiles/filedetails/?id=2884724013) | Not checked yet |  |  |  |  |
 | [Nicanor The Steppe Nomad](https://steamcommunity.com/sharedfiles/filedetails/?id=2887553628) | Not checked yet |  |  |  |  |
-| [No Companion Limit](https://steamcommunity.com/sharedfiles/filedetails/?id=3645166294) | Not checked yet | 1 works, 0 broken | 2026-11-28 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [No Companion Limit](https://steamcommunity.com/sharedfiles/filedetails/?id=3645166294) | Not checked yet | 2 works, 0 broken | 2026-12-02 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [No Smithing Stamina Cost](https://steamcommunity.com/sharedfiles/filedetails/?id=3582354036) | Not checked yet |  |  |  |  |
 | [No Time Limit](https://steamcommunity.com/sharedfiles/filedetails/?id=2882021409) | Not checked yet |  |  |  |  |
 | [NoArmyRestriction](https://www.nexusmods.com/mountandblade2bannerlord/mods/3537) | Not checked yet |  |  |  |  |
@@ -511,7 +516,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Separatism](https://steamcommunity.com/sharedfiles/filedetails/?id=2890977393) | Not checked yet | 1 works, 0 broken | 2026-11-28 |  |  |
 | [Serve as Soldier](https://www.nexusmods.com/mountandblade2bannerlord/mods/3242) | Not checked yet |  |  |  |  |
 | [Settlement Culture Changer](https://www.nexusmods.com/mountandblade2bannerlord/mods/2768) | Not checked yet |  |  |  |  |
-| [Settlement Culture Drift](https://steamcommunity.com/sharedfiles/filedetails/?id=3777470096) | Not checked yet | 1 works, 0 broken | 2026-10-26 | v0.1.6 | Legacy Coop setup. Support on 0.1.8 is unverified. Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
+| [Settlement Culture Drift](https://steamcommunity.com/sharedfiles/filedetails/?id=3777470096) | Not checked yet | 2 works, 0 broken | 2026-12-02 | v0.1.6 | Legacy Coop setup. Support on 0.1.8 is unverified. Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
 | [Settlement Icons](https://www.nexusmods.com/mountandblade2bannerlord/mods/429) | Not checked yet |  |  |  |  |
 | [Settlement Icons - Redesign](https://www.nexusmods.com/mountandblade2bannerlord/mods/2717) | Not checked yet |  |  |  |  |
 | Settlement Map | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
@@ -633,4 +638,4 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Zweihander and Claymore](https://steamcommunity.com/sharedfiles/filedetails/?id=2913601276) | Not checked yet | 1 works, 0 broken | 2026-11-01 |  |  |
 | [zzy.ExtraLevelUp](https://steamcommunity.com/sharedfiles/filedetails/?id=2875931856) | Not checked yet |  |  |  |  |
 
-600 mods.
+605 mods.
