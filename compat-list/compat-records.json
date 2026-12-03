@@ -1,4 +1,18 @@
 {
   "SchemaVersion": 1,
-  "Records": []
+  "Records": [
+    {
+      "Id": "RBM",
+      "Verdict": "Broken",
+      "TestedVersions": [
+        "v4.8.3",
+        "v4.3.5",
+        "v4.5.4"
+      ],
+      "TestedCoopVersion": "v0.1.8",
+      "Notes": "0 players reported works, 3 broken, with the Coodsz tools.",
+      "Url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492",
+      "UpdatedAt": "2026-11-30T17:40:20Z"
+    }
+  ]
 }

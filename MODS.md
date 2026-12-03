@@ -56,7 +56,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Europe_LemmyProject](https://steamcommunity.com/sharedfiles/filedetails/?id=2875102059) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | Fast Mode | Broken |  |  | v0.1.6 | Optional official module. Coop refuses a player who has it turned on. Turn it off on the host and every player. |
 | [Make Calradia Great Again](https://steamcommunity.com/sharedfiles/filedetails/?id=2910466267) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
-| [Realistic Battle Mod (RBM)](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | Broken | 0 works, 1 broken | 2026-11-07 | v0.1.6 | Broken in Coop for the campaign economy; combat works. Parties auto buy worn gear, posture and stamina do not sync, and on a Coodsz Host server with only RBM (even the AI module alone) town weapon stocks drain over the first week and never refill and some workshops (Velvet) never produce. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; report by Mistaken., 2026-10-13; Lulu reported the same on 2026-10-07 (old Coop 0.1.5 thread). |
+| [Realistic Battle Mod (RBM)](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | Broken | 0 works, 3 broken | 2026-11-30 | v0.1.6 | Broken in Coop for the campaign economy; combat works. Parties auto buy worn gear, posture and stamina do not sync, and on a Coodsz Host server with only RBM (even the AI module alone) town weapon stocks drain over the first week and never refill and some workshops (Velvet) never produce. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; report by Mistaken., 2026-10-13; Lulu reported the same on 2026-10-07 (old Coop 0.1.5 thread). |
 | [Realm of Thrones](https://www.nexusmods.com/mountandblade2bannerlord/mods/2907) | Broken |  |  | v0.1.6 | Use the Coodsz Realm of Thrones tools with Realm of Thrones 8.1.2, War Sails and Bannerlord 1.4.8. That stack uses its own Coop build. |
 | [Realms Forgotten](https://www.nexusmods.com/mountandblade2bannerlord/mods/4455) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Scum and Villainy](https://www.nexusmods.com/mountandblade2bannerlord/mods/426) | Broken |  |  | v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
@@ -381,6 +381,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | Limitless | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
 | [LimitlessMarket](https://steamcommunity.com/sharedfiles/filedetails/?id=3031250038) | Not checked yet |  |  |  |  |
 | Lively Animations | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Not fully synced between players, and the server can take 30 minutes or more to start. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
+| Living Calradia | Not checked yet | 0 works, 1 broken | 2026-11-30 |  |  |
 | [LogRaam's Full Body Sliders](https://www.nexusmods.com/mountandblade2bannerlord/mods/2045) | Not checked yet |  |  |  |  |
 | [Longer and Bigger Crafting Parts with Uniform Scaling](https://steamcommunity.com/sharedfiles/filedetails/?id=2887434433) | Not checked yet |  |  |  |  |
 | [LootEveryone](https://www.nexusmods.com/mountandblade2bannerlord/mods/535) | Not checked yet |  |  |  |  |
@@ -404,7 +405,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [MixMashChineseFantasyArmorPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3167500438) | Not checked yet |  |  |  |  |
 | [Mod Configuration Menu (MCM)](https://www.nexusmods.com/mountandblade2bannerlord/mods/612) | Not checked yet | 1 works, 0 broken | 2026-11-13 | v0.1.6 | MCM 5.13.1 has a Bannerlord 1.5.7 build. Host settings sync with Coop 0.1.8 is unverified. |
 | [ModLib](https://www.nexusmods.com/mountandblade2bannerlord/mods/592) | Not checked yet |  |  |  |  |
-| Modular Smithing 2 | Not checked yet | 1 works, 0 broken | 2026-11-13 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| Modular Smithing 2 | Not checked yet | 1 works, 1 broken | 2026-12-01 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [MolochsDuels](https://steamcommunity.com/sharedfiles/filedetails/?id=2880161030) | Not checked yet |  |  |  |  |
 | [Mordhau Voices in battle](https://www.nexusmods.com/mountandblade2bannerlord/mods/5925) | Not checked yet |  |  |  |  |
 | [More Battle Shouts](https://steamcommunity.com/sharedfiles/filedetails/?id=3622146187) | Not checked yet |  |  |  |  |
@@ -632,4 +633,4 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Zweihander and Claymore](https://steamcommunity.com/sharedfiles/filedetails/?id=2913601276) | Not checked yet | 1 works, 0 broken | 2026-11-01 |  |  |
 | [zzy.ExtraLevelUp](https://steamcommunity.com/sharedfiles/filedetails/?id=2875931856) | Not checked yet |  |  |  |  |
 
-599 mods.
+600 mods.
