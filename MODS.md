@@ -129,7 +129,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Bandit Militias](https://www.nexusmods.com/mountandblade2bannerlord/mods/1768) | Not checked yet |  |  |  |  |
 | [Bandit Variety](https://www.nexusmods.com/mountandblade2bannerlord/mods/3041) | Not checked yet |  |  |  |  |
 | [Banks of Calradia](https://steamcommunity.com/sharedfiles/filedetails/?id=3596556635) | Not checked yet |  |  |  |  |
-| [Banner Editor](https://www.nexusmods.com/mountandblade2bannerlord/mods/4944) | Not checked yet |  |  |  |  |
+| [Banner Editor](https://www.nexusmods.com/mountandblade2bannerlord/mods/4944) | Not checked yet | 1 works, 0 broken | 2026-12-04 |  |  |
 | [Banner Fix](https://www.nexusmods.com/mountandblade2bannerlord/mods/4600) | Not checked yet | 3 works, 0 broken | 2026-11-27 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Load it before Raise your Banner. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [BannerColorPersistence with BannerPaste](https://steamcommunity.com/sharedfiles/filedetails/?id=2875642325) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Banner colors only last for the session. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
 | BannerCraft | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Fast clicks can desync materials. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
@@ -156,6 +156,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Battle Mini Map](https://steamcommunity.com/sharedfiles/filedetails/?id=2876503777) | Not checked yet |  |  |  |  |
 | [Battlefield Duel](https://steamcommunity.com/sharedfiles/filedetails/?id=3412388072) | Not checked yet |  |  |  |  |
 | Battlefield Equipment | Not checked yet | 0 works, 1 broken | 2026-11-04 |  |  |
+| BattleOrderTweaks | Not checked yet | 1 works, 0 broken | 2026-12-04 |  |  |
 | [BattleSize](https://www.nexusmods.com/mountandblade2bannerlord/mods/2803) | Not checked yet |  |  |  |  |
 | [BattleSize Resized](https://www.nexusmods.com/mountandblade2bannerlord/mods/8177) | Not checked yet |  |  |  |  |
 | [Beards Fix](https://steamcommunity.com/sharedfiles/filedetails/?id=2933297952) | Not checked yet |  |  |  |  |
@@ -239,6 +240,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | Clan Tier Expanded | Not checked yet | 1 works, 0 broken | 2026-12-02 |  |  |
 | [Commander](https://steamcommunity.com/sharedfiles/filedetails/?id=3670027574) | Not checked yet |  |  |  |  |
 | [Community Patch](https://www.nexusmods.com/mountandblade2bannerlord/mods/186) | Not checked yet |  |  |  |  |
+| Companion & Party Limits Expanded | Not checked yet | 1 works, 0 broken | 2026-12-04 |  |  |
 | Companion Autonomy | Not checked yet | 1 works, 0 broken | 2026-12-01 |  |  |
 | [Companions Limit UnLock](https://steamcommunity.com/sharedfiles/filedetails/?id=3310745531) | Not checked yet |  |  |  |  |
 | [Complex Characters](https://www.nexusmods.com/mountandblade2bannerlord/mods/7565) | Not checked yet |  |  |  |  |
@@ -459,6 +461,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Perfect Executioner](https://www.nexusmods.com/mountandblade2bannerlord/mods/3260) | Not checked yet |  |  |  |  |
 | [Perfect Fire Arrows](https://www.nexusmods.com/mountandblade2bannerlord/mods/3303) | Not checked yet | 2 works, 0 broken | 2026-11-25 | v0.1.6 | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. |
 | [Performance Optimizer](https://steamcommunity.com/sharedfiles/filedetails/?id=3719370392) | Not checked yet |  |  |  |  |
+| Player Division Assignment (test build) | Not checked yet | 1 works, 0 broken | 2026-12-04 |  |  |
 | [Player Execution](https://www.nexusmods.com/mountandblade2bannerlord/mods/1210) | Not checked yet |  |  |  |  |
 | [Player Governor](https://steamcommunity.com/sharedfiles/filedetails/?id=2945241650) | Not checked yet |  |  |  |  |
 | [Player Selection Switch](https://www.nexusmods.com/mountandblade2bannerlord/mods/6522) | Not checked yet |  |  |  |  |
@@ -492,6 +495,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Reign of Sword](https://www.nexusmods.com/mountandblade2bannerlord/mods/2221) | Not checked yet |  |  |  |  |
 | [Reinforcement System](https://www.nexusmods.com/mountandblade2bannerlord/mods/6501) | Not checked yet |  |  |  |  |
 | [Relentless Smith](https://steamcommunity.com/sharedfiles/filedetails/?id=2882064139) | Not checked yet |  |  |  |  |
+| Remote Settlement Management | Not checked yet | 1 works, 0 broken | 2026-12-04 |  |  |
 | [Remove Fog of War](https://steamcommunity.com/sharedfiles/filedetails/?id=2956986632) | Not checked yet |  |  |  |  |
 | [Rename Companions](https://steamcommunity.com/sharedfiles/filedetails/?id=2875725090) | Not checked yet |  |  |  |  |
 | [Responsive Soldiers](https://www.nexusmods.com/mountandblade2bannerlord/mods/1136) | Not checked yet |  |  |  |  |
@@ -638,4 +642,4 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Zweihander and Claymore](https://steamcommunity.com/sharedfiles/filedetails/?id=2913601276) | Not checked yet | 1 works, 0 broken | 2026-11-01 |  |  |
 | [zzy.ExtraLevelUp](https://steamcommunity.com/sharedfiles/filedetails/?id=2875931856) | Not checked yet |  |  |  |  |
 
-605 mods.
+609 mods.
