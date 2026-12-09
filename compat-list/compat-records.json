@@ -2,17 +2,6 @@
   "SchemaVersion": 1,
   "Records": [
     {
-      "Id": "BannerFix",
-      "Verdict": "Works",
-      "TestedVersions": [
-        "v4.0.0",
-        "v3.3.6"
-      ],
-      "TestedCoopVersion": "v0.1.8",
-      "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
-      "UpdatedAt": "2026-11-27T23:34:37Z"
-    },
-    {
       "Id": "CavalryChargeAI",
       "Verdict": "Works",
       "TestedVersions": [
@@ -21,63 +10,6 @@
       "TestedCoopVersion": "v0.1.8",
       "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
       "UpdatedAt": "2026-12-02T01:28:04Z"
-    },
-    {
-      "Id": "DismembermentPlus",
-      "Verdict": "Works",
-      "TestedVersions": [
-        "v2.0.8.8"
-      ],
-      "TestedCoopVersion": "v0.1.8",
-      "Notes": "6 players reported works, 0 broken, with the Coodsz tools.",
-      "Url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2875093027",
-      "UpdatedAt": "2026-12-08T00:06:25Z"
-    },
-    {
-      "Id": "OpenSourceArmory",
-      "Verdict": "Works",
-      "TestedVersions": [
-        "v2.1.0",
-        "v2.0.0"
-      ],
-      "TestedCoopVersion": "v0.1.8",
-      "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
-      "Url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3011479883",
-      "UpdatedAt": "2026-11-28T20:08:31Z"
-    },
-    {
-      "Id": "OpenSourceWeaponry",
-      "Verdict": "Works",
-      "TestedVersions": [
-        "v2.1.0",
-        "v2.0.1"
-      ],
-      "TestedCoopVersion": "v0.1.8",
-      "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
-      "Url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3010984416",
-      "UpdatedAt": "2026-11-28T20:08:35Z"
-    },
-    {
-      "Id": "RaiseYourBanner",
-      "Verdict": "Works",
-      "TestedVersions": [
-        "v17.0.9",
-        "v16.1.7"
-      ],
-      "TestedCoopVersion": "v0.1.8",
-      "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
-      "UpdatedAt": "2026-11-27T23:34:35Z"
-    },
-    {
-      "Id": "RaiseYourTorch",
-      "Verdict": "Works",
-      "TestedVersions": [
-        "v7.3.7",
-        "v7.2.9"
-      ],
-      "TestedCoopVersion": "v0.1.8",
-      "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
-      "UpdatedAt": "2026-11-27T23:34:33Z"
     },
     {
       "Id": "RBM",
