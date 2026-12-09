@@ -107,6 +107,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | Artems Chariots | Not checked yet |  |  |  | Asked about in the thread; not tested in Coop yet. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | [Artems Nostalgic Conversations](https://www.nexusmods.com/mountandblade2bannerlord/mods/6684) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Not fully synced between players, and the server can take 30 minutes or more to start. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
 | ArtemsBetterUIVisuals | Not checked yet | 0 works, 1 broken | 2026-11-11 |  |  |
+| ArtOfWar | Not checked yet | 1 works, 0 broken | 2026-12-08 |  |  |
 | Assassin's Creed Combat | Not checked yet | 1 works, 0 broken | 2026-10-30 |  |  |
 | [Attack Hideouts During Daytime](https://steamcommunity.com/sharedfiles/filedetails/?id=2875752021) | Not checked yet |  |  |  |  |
 | [Attribute Per Level](https://www.nexusmods.com/mountandblade2bannerlord/mods/121) | Not checked yet |  |  |  |  |
@@ -132,7 +133,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Banner Editor](https://www.nexusmods.com/mountandblade2bannerlord/mods/4944) | Not checked yet | 1 works, 0 broken | 2026-12-04 |  |  |
 | [Banner Fix](https://www.nexusmods.com/mountandblade2bannerlord/mods/4600) | Not checked yet | 3 works, 0 broken | 2026-11-27 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Load it before Raise your Banner. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [BannerColorPersistence with BannerPaste](https://steamcommunity.com/sharedfiles/filedetails/?id=2875642325) | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Banner colors only last for the session. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
-| BannerCraft | Not checked yet |  |  | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Fast clicks can desync materials. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| BannerCraft | Not checked yet | 1 works, 0 broken | 2026-12-08 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Fast clicks can desync materials. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [BannerEditor Enhancer](https://www.nexusmods.com/mountandblade2bannerlord/mods/8) | Not checked yet |  |  |  |  |
 | [BannerLib](https://www.nexusmods.com/mountandblade2bannerlord/mods/131) | Not checked yet |  |  |  |  |
 | [Bannerloot](https://steamcommunity.com/sharedfiles/filedetails/?id=3615438656) | Not checked yet |  |  |  |  |
@@ -268,7 +269,7 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Diplomacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2881380744) | Not checked yet | 1 works, 1 broken | 2026-11-28 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Known issues, the fork too. Use Coodsz's Diplomacy.CoopCompat right after it on the server and every player. One player saw the vanilla launcher crash with Diplomacy and the patch; mod launchers are fine. Patch available: Diplomacy.CoopCompat. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Diplomacy Coop Compat | Not checked yet | 1 works, 0 broken | 2026-10-26 | v0.1.6 | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Coodsz patch for Diplomacy, comes with the Coodsz tools. Made for Coop 0.1.6. Turns off war exhaustion and messengers in Coop and sends its buttons through the server. Load it right after Diplomacy, on the server and every player. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | [Dismemberment](https://www.nexusmods.com/mountandblade2bannerlord/mods/400) | Not checked yet |  |  |  |  |
-| [Dismemberment (Plus)](https://steamcommunity.com/sharedfiles/filedetails/?id=2875093027) | Not checked yet | 5 works, 0 broken | 2026-12-02 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. The host and every player need the same version. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [Dismemberment (Plus)](https://steamcommunity.com/sharedfiles/filedetails/?id=2875093027) | Not checked yet | 6 works, 0 broken | 2026-12-08 | v0.1.5 | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. The host and every player need the same version. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Distinguished Service](https://steamcommunity.com/sharedfiles/filedetails/?id=2891413076) | Not checked yet |  |  |  |  |
 | [Donate Food To Settlement](https://steamcommunity.com/sharedfiles/filedetails/?id=3669537268) | Not checked yet |  |  |  |  |
 | [Dro's Lighting Improvements](https://www.nexusmods.com/mountandblade2bannerlord/mods/6) | Not checked yet |  |  |  |  |
@@ -642,4 +643,4 @@ With a GitHub account you can also use the [report form](https://github.com/Cood
 | [Zweihander and Claymore](https://steamcommunity.com/sharedfiles/filedetails/?id=2913601276) | Not checked yet | 1 works, 0 broken | 2026-11-01 |  |  |
 | [zzy.ExtraLevelUp](https://steamcommunity.com/sharedfiles/filedetails/?id=2875931856) | Not checked yet |  |  |  |  |
 
-609 mods.
+610 mods.
