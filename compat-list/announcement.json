@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "vacation-2026-11",
-  "enabled": true,
+  "enabled": false,
   "tools": ["coop", "taom", "ad1259", "be"],
   "title": {
     "en": "Coodsz is on vacation",
