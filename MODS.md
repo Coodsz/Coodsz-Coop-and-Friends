@@ -22,10 +22,10 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 79 | No verdict from Coodsz yet. More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 80 | No verdict from Coodsz yet. More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 12 | No verdict from Coodsz yet. More players said it is broken than said it works. |
 | [Broken](#broken) | 33 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 483 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Not checked yet](#not-checked-yet) | 482 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -99,6 +99,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | LOTRLOME_Armory | 1 works, 0 broken<br>last 2026-11-26 | Mod e1.5.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Minor Faction Tavern Troops (DLC) | 1 works, 0 broken<br>last 2026-11-29 | Mod v1.4.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Mod Configuration Menu (MCM)](https://www.nexusmods.com/mountandblade2bannerlord/mods/612) | 1 works, 0 broken<br>last 2026-11-13 | Mod v5.13.1<br>Coop v0.1.8<br>Bannerlord v1.4.8 |  | MCM 5.13.1 has a Bannerlord 1.5.7 build. Host settings sync with Coop 0.1.8 is unverified. |
+| [MoreArenas](https://steamcommunity.com/sharedfiles/filedetails/?id=2875080792) | 1 works, 0 broken<br>last 2026-12-09 | Mod e1.5.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [No Companion Limit](https://steamcommunity.com/sharedfiles/filedetails/?id=3645166294) | 2 works, 0 broken<br>last 2026-12-02 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Open Source Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=3011479883) | 3 works, 0 broken<br>last 2026-11-28 | Mod v2.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Load Open Source Armory, then Saddlery, then Weaponry. If a player crashes on start, delete the mod's Shaders folder on that PC. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Open Source Saddlery](https://steamcommunity.com/sharedfiles/filedetails/?id=3010990914) | 2 works, 0 broken<br>last 2026-11-25 | Mod v2.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Load it after Open Source Armory and before Open Source Weaponry. If a player crashes on start, delete the mod's Shaders folder on that PC. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
@@ -487,7 +488,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [More Tavern Companions](https://steamcommunity.com/sharedfiles/filedetails/?id=3647615254) |  |  |  |  |
 | [More Trait Info](https://steamcommunity.com/sharedfiles/filedetails/?id=2961485825) |  |  |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [More Troops Mod](https://www.nexusmods.com/mountandblade2bannerlord/mods/2121) |  |  |  |  |
-| [MoreArenas](https://steamcommunity.com/sharedfiles/filedetails/?id=2875080792) |  |  |  |  |
 | [MoreCompanionFresh](https://steamcommunity.com/sharedfiles/filedetails/?id=3025870331) |  |  |  |  |
 | MoreNationsRemastered COOP Fix |  |  |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. The Coop fix for More Nations Remastered. Use both together. |
 | [Morgana The Chosen One](https://steamcommunity.com/sharedfiles/filedetails/?id=2885179107) |  |  |  |  |
