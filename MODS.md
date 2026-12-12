@@ -22,10 +22,10 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 80 | No verdict from Coodsz yet. More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 79 | No verdict from Coodsz yet. More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 12 | No verdict from Coodsz yet. More players said it is broken than said it works. |
 | [Broken](#broken) | 33 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 482 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Not checked yet](#not-checked-yet) | 483 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -61,7 +61,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Balanced Tournament Armor](https://steamcommunity.com/sharedfiles/filedetails/?id=2875978806) | 1 works, 0 broken<br>last 2026-10-28 | Mod v1.2.0<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
 | [Banner Editor](https://www.nexusmods.com/mountandblade2bannerlord/mods/4944) | 1 works, 0 broken<br>last 2026-12-04 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Banner Fix](https://www.nexusmods.com/mountandblade2bannerlord/mods/4600) | 3 works, 0 broken<br>last 2026-11-27 | Mod v4.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Load it before Raise your Banner. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
-| BannerCraft | 1 works, 0 broken<br>last 2026-12-08 | Mod v1.4.7<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Fast clicks can desync materials. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Battle Instinct](https://www.nexusmods.com/mountandblade2bannerlord/mods/13484) | 1 works, 0 broken<br>last 2026-10-24 | Mod v0.7.4<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  | Asked about in the thread; not tested in Coop yet. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | BattleOrderTweaks | 1 works, 0 broken<br>last 2026-12-04 | Mod v1.0.6<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Ben's Armory | 1 works, 0 broken<br>last 2026-12-01 | Mod v1.4.8.119303<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -237,6 +236,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Bandit Variety](https://www.nexusmods.com/mountandblade2bannerlord/mods/3041) |  |  |  |  |
 | [Banks of Calradia](https://steamcommunity.com/sharedfiles/filedetails/?id=3596556635) |  |  |  |  |
 | [BannerColorPersistence with BannerPaste](https://steamcommunity.com/sharedfiles/filedetails/?id=2875642325) |  |  |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Banner colors only last for the session. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
+| BannerCraft |  |  |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Fast clicks can desync materials. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [BannerEditor Enhancer](https://www.nexusmods.com/mountandblade2bannerlord/mods/8) |  |  |  |  |
 | [BannerLib](https://www.nexusmods.com/mountandblade2bannerlord/mods/131) |  |  |  |  |
 | [Bannerloot](https://steamcommunity.com/sharedfiles/filedetails/?id=3615438656) |  |  |  |  |
