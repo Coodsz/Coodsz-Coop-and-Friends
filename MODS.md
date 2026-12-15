@@ -22,10 +22,10 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 79 | No verdict from Coodsz yet. More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 78 | No verdict from Coodsz yet. More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 20 | No verdict from Coodsz yet. More players said it is broken than said it works. |
-| [Broken](#broken) | 33 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 480 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Broken](#broken) | 35 | Known to break Coop or to stop players from joining. Leave it off. |
+| [Not checked yet](#not-checked-yet) | 479 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -90,7 +90,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Hold the Line | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Immersive Battlefields](https://www.nexusmods.com/mountandblade2bannerlord/mods/4633) | 1 works, 0 broken<br>last 2026-11-27 | Mod v3.7.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Battle looks only. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Improved Economy For AI Lords](https://www.nexusmods.com/mountandblade2bannerlord/mods/8698) | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
-| [Improved Garrisons](https://steamcommunity.com/sharedfiles/filedetails/?id=2859265386) | 3 works, 1 broken<br>last 2026-11-28 | Coop v0.1.7<br>Bannerlord v1.4.8 |  | Improved Garrisons 4.3.1.0 has a Bannerlord 1.5.7 build. Coop 0.1.8 compatibility is unverified. Older CoopModPatch tests found map desync and repeated garrison wage changes. |
 | [Item Quality Indicator](https://steamcommunity.com/sharedfiles/filedetails/?id=3674878917) | 1 works, 0 broken<br>last 2026-11-25 | Mod v0.0.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | ItemQualityVisuals | 1 works, 0 broken<br>last 2026-10-24 | Mod v1.1.5<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
 | Limitless | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -171,12 +170,14 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Calradia Expanded Kingdoms](https://www.nexusmods.com/mountandblade2bannerlord/mods/2828) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Calradia Factions Enhanced (CFE)](https://www.nexusmods.com/mountandblade2bannerlord/mods/3762) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [COOP Family](https://steamcommunity.com/sharedfiles/filedetails/?id=3797748062) |  |  | Coop v0.1.6 | COOP Family by S1MA$H, on Steam Workshop 3797748062, made for Coop 0.1.5. Obsolete on Coop 0.1.6, which has family, birth and aging built in. Leave it and birth or aging mods off. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
+| [CoopModPatch](https://steamcommunity.com/sharedfiles/filedetails/?id=3786391685) | 3 works, 3 broken<br>last 2026-11-28 | Mod v0.7.1<br>Coop v0.1.7<br>Bannerlord v1.4.8 | Coop v0.1.6 | CoopModPatch is abandoned and broken. Improved Garrisons is broken without it. Coodsz, 2026-12-15. |
 | [Detailed Character Creation](https://steamcommunity.com/sharedfiles/filedetails/?id=2886299887) | 1 works, 0 broken<br>last 2026-12-02 | Mod v1.8.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 | Coop v0.1.5 | Broken in Coop; companions are not saved and players can change their own character. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Empires of Europe 1100](https://steamcommunity.com/sharedfiles/filedetails/?id=2968204274) | 1 works, 2 broken<br>last 2026-12-12 | Coop v0.1.9<br>Bannerlord v1.5.7 | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Empires of Europe 1700](https://steamcommunity.com/sharedfiles/filedetails/?id=3231544373) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Empires of Europe Americas](https://steamcommunity.com/sharedfiles/filedetails/?id=3655976656) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Europe_LemmyProject](https://steamcommunity.com/sharedfiles/filedetails/?id=2875102059) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | Fast Mode |  |  | Coop v0.1.6 | Optional official module. Coop refuses a player who has it turned on. Turn it off on the host and every player. |
+| [Improved Garrisons](https://steamcommunity.com/sharedfiles/filedetails/?id=2859265386) | 3 works, 1 broken<br>last 2026-11-28 | Coop v0.1.7<br>Bannerlord v1.4.8 | Coop v0.1.5 | Broken. It needs CoopModPatch, which is abandoned and broken. Coodsz, 2026-12-15. |
 | [Make Calradia Great Again](https://steamcommunity.com/sharedfiles/filedetails/?id=2910466267) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Realistic Battle Mod (RBM)](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | 0 works, 5 broken<br>last 2026-12-04 | Mod v4.8.3<br>Coop v0.1.8<br>Bannerlord v1.5.7 | Coop v0.1.6 | Broken in Coop for the campaign economy; combat works. Parties auto buy worn gear, posture and stamina do not sync, and on a Coodsz Host server with only RBM (even the AI module alone) town weapon stocks drain over the first week and never refill and some workshops (Velvet) never produce. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; report by Mistaken., 2026-10-13; Lulu reported the same on 2026-10-07 (old Coop 0.1.5 thread). |
 | [Realm of Thrones](https://www.nexusmods.com/mountandblade2bannerlord/mods/2907) |  |  | Coop v0.1.6 | Use the Coodsz Realm of Thrones tools with Realm of Thrones 8.1.2, War Sails and Bannerlord 1.4.8. That stack uses its own Coop build. |
@@ -341,7 +342,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Companions Limit UnLock](https://steamcommunity.com/sharedfiles/filedetails/?id=3310745531) |  |  |  |  |
 | [Complex Characters](https://www.nexusmods.com/mountandblade2bannerlord/mods/7565) |  |  |  |  |
 | [Control Your Allies After Death](https://www.nexusmods.com/mountandblade2bannerlord/mods/407) |  |  |  |  |
-| [CoopModPatch](https://steamcommunity.com/sharedfiles/filedetails/?id=3786391685) | 3 works, 3 broken<br>last 2026-11-28 | Mod v0.7.1<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  | Legacy patch for Improved Garrisons, Settlement Culture Drift and My Little Warband. Used on Coop 0.1.5 and 0.1.6. The Coodsz Coop compatibility pack for 0.1.8 is in development. |
 | [Courier](https://www.nexusmods.com/mountandblade2bannerlord/mods/9048) |  |  |  |  |
 | CourierMessenger | 1 works, 1 broken<br>last 2026-11-27 | Mod v1.2.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Crafting Order Indicator |  |  |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
