@@ -23,7 +23,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
 | [Reported working](#reported-working) | 79 | No verdict from Coodsz yet. More players said it works than said it is broken. |
-| [Reported broken](#reported-broken) | 19 | No verdict from Coodsz yet. More players said it is broken than said it works. |
+| [Reported broken](#reported-broken) | 20 | No verdict from Coodsz yet. More players said it is broken than said it works. |
 | [Broken](#broken) | 33 | Known to break Coop or to stop players from joining. Leave it off. |
 | [Not checked yet](#not-checked-yet) | 480 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
@@ -84,7 +84,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Encyclopedia Extender Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=2953564744) | 2 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Encyclopedia Filters Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2916000111) | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | EpicSieges | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.1.6<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
-| [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2859188632) | 2 works, 0 broken<br>last 2026-12-05 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Library other mods need. It stays on the list; its menus do not run on the dedicated server. |
+| [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2859188632) | 2 works, 1 broken<br>last 2026-12-05 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Library other mods need. It stays on the list; its menus do not run on the dedicated server. |
 | Heraldry Studio - Complete Collection | 1 works, 0 broken<br>last 2026-12-02 | Mod v1.7.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Historical Banner Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=2990327671) | 1 works, 0 broken<br>last 2026-10-25 | Mod v1.2.8<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
 | Hold the Line | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -116,7 +116,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [RTS Camera](https://steamcommunity.com/sharedfiles/filedetails/?id=3747725551) | 2 works, 0 broken<br>last 2026-12-05 | Mod v5.5.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Opening its settings in a battle crashes the other player, and tournaments crash. Patch available: RTSCamera_Coop_Fixed for battle rewards, outdated. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
 | [RTS Camera Command System](https://steamcommunity.com/sharedfiles/filedetails/?id=3747771970) | 1 works, 0 broken<br>last 2026-11-24 | Mod v5.5.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Needs RTS Camera. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. |
 | [Separatism](https://steamcommunity.com/sharedfiles/filedetails/?id=2890977393) | 1 works, 0 broken<br>last 2026-11-28 | Mod v1.5.7<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
-| [Settlement Culture Drift](https://steamcommunity.com/sharedfiles/filedetails/?id=3777470096) | 2 works, 0 broken<br>last 2026-12-02 | Mod v1.2.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Legacy Coop setup. Support on 0.1.8 is unverified. Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
+| [Settlement Culture Drift](https://steamcommunity.com/sharedfiles/filedetails/?id=3777470096) | 2 works, 1 broken<br>last 2026-12-02 | Mod v1.2.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Legacy Coop setup. Support on 0.1.8 is unverified. Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
 | SettlementMap | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.0.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | SiegeAIFix | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.10.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | SiegeEngines_Extended_Vanilla+ | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.2.12<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -139,6 +139,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Dynamic Party Size | 0 works, 1 broken<br>last 2026-11-28 | Mod v1.8.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Faster Construction | 0 works, 1 broken<br>last 2026-11-16 | Mod v1.1.2<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | [Fourberie](https://steamcommunity.com/sharedfiles/filedetails/?id=2875710877) | 0 works, 1 broken<br>last 2026-12-08 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| Grounded Combat Mechanics | 0 works, 1 broken<br>last 2026-12-05 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Infinite Smithing Stamina | 0 works, 1 broken<br>last 2026-12-14 | Mod v1.1.0<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | LifelongLearning | 0 works, 1 broken<br>last 2026-12-12 | Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | Living Calradia | 0 works, 1 broken<br>last 2026-11-30 | Mod v0.21.146<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -682,4 +683,4 @@ Logs and help page (or **Report** on the bar after a game), and pick Works or Br
 GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-Coop-and-Friends/issues/new?template=mod-compat.yml).
 
-614 mods.
+615 mods.
