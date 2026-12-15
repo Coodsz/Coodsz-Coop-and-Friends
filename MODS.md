@@ -22,8 +22,8 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 80 | No verdict from Coodsz yet. More players said it works than said it is broken. |
-| [Reported broken](#reported-broken) | 18 | No verdict from Coodsz yet. More players said it is broken than said it works. |
+| [Reported working](#reported-working) | 79 | No verdict from Coodsz yet. More players said it works than said it is broken. |
+| [Reported broken](#reported-broken) | 19 | No verdict from Coodsz yet. More players said it is broken than said it works. |
 | [Broken](#broken) | 33 | Known to break Coop or to stop players from joining. Leave it off. |
 | [Not checked yet](#not-checked-yet) | 480 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
@@ -78,7 +78,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Companion Autonomy | 1 works, 0 broken<br>last 2026-12-01 | Mod v1.2.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [COOP Server Settings Lock](https://steamcommunity.com/sharedfiles/filedetails/?id=3794802607) | 1 works, 0 broken<br>last 2026-10-29 | Coop v0.1.6<br>Bannerlord v1.4.8 |  | Retired and not needed. By S1MA$H. It is gone from the Workshop, Nexus and ModDB and is no longer part of the Coodsz setup. Coop checks that the host and the players load the same mods, so the host and every player turn it off together. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager. Source: Coodsz, 2026-10-29. |
 | [Crusaders](https://steamcommunity.com/sharedfiles/filedetails/?id=2927895725) | 1 works, 0 broken<br>last 2026-11-01 | Mod v1.0.0<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
-| Diplomacy Coop Compat | 1 works, 0 broken<br>last 2026-10-26 | Mod v1.0.0<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Coodsz patch for Diplomacy, comes with the Coodsz tools. Made for Coop 0.1.6. Turns off war exhaustion and messengers in Coop and sends its buttons through the server. Load it right after Diplomacy, on the server and every player. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | [Dismemberment (Plus)](https://steamcommunity.com/sharedfiles/filedetails/?id=2875093027) | 6 works, 0 broken<br>last 2026-12-08 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. The host and every player need the same version. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Elite AI Armies | 1 works, 0 broken<br>last 2026-12-02 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Enable Achievement](https://steamcommunity.com/sharedfiles/filedetails/?id=2880190747) | 1 works, 0 broken<br>last 2026-11-01 | Mod v0.0.2<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
@@ -136,6 +135,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | ArtemsBetterUIVisuals | 0 works, 1 broken<br>last 2026-11-11 | Mod v1.0.5<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | Battlefield Equipment | 0 works, 1 broken<br>last 2026-11-04 | Mod v0.6.0<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | BetterPerk | 0 works, 1 broken<br>last 2026-11-23 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| [Diplomacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2881380744) | 1 works, 2 broken<br>last 2026-12-05 | Mod v1.5.7<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Known issues, the fork too. Use Coodsz's Diplomacy.CoopCompat right after it on the server and every player. One player saw the vanilla launcher crash with Diplomacy and the patch; mod launchers are fine. Patch available: Diplomacy.CoopCompat. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Dynamic Party Size | 0 works, 1 broken<br>last 2026-11-28 | Mod v1.8.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Faster Construction | 0 works, 1 broken<br>last 2026-11-16 | Mod v1.1.2<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | [Fourberie](https://steamcommunity.com/sharedfiles/filedetails/?id=2875710877) | 0 works, 1 broken<br>last 2026-12-08 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -358,7 +358,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [DeReMilitari](https://steamcommunity.com/sharedfiles/filedetails/?id=2875168687) |  |  |  |  |
 | [Detailed Character Creation - Additional Sliders](https://steamcommunity.com/sharedfiles/filedetails/?id=3072569986) |  |  |  |  |
 | [Developer Console](https://www.nexusmods.com/mountandblade2bannerlord/mods/4) |  |  |  |  |
-| [Diplomacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2881380744) | 1 works, 1 broken<br>last 2026-11-28 | Mod v1.5.7<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Known issues, the fork too. Use Coodsz's Diplomacy.CoopCompat right after it on the server and every player. One player saw the vanilla launcher crash with Diplomacy and the patch; mod launchers are fine. Patch available: Diplomacy.CoopCompat. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| Diplomacy Coop Compat | 1 works, 1 broken<br>last 2026-11-30 | Mod v1.1.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Coodsz patch for Diplomacy, comes with the Coodsz tools. Made for Coop 0.1.6. Turns off war exhaustion and messengers in Coop and sends its buttons through the server. Load it right after Diplomacy, on the server and every player. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | [Dismemberment](https://www.nexusmods.com/mountandblade2bannerlord/mods/400) |  |  |  |  |
 | [Distinguished Service](https://steamcommunity.com/sharedfiles/filedetails/?id=2891413076) |  |  |  |  |
 | [Donate Food To Settlement](https://steamcommunity.com/sharedfiles/filedetails/?id=3669537268) |  |  |  |  |
