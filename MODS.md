@@ -23,9 +23,9 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
 | [Reported working](#reported-working) | 80 | No verdict from Coodsz yet. More players said it works than said it is broken. |
-| [Reported broken](#reported-broken) | 12 | No verdict from Coodsz yet. More players said it is broken than said it works. |
+| [Reported broken](#reported-broken) | 17 | No verdict from Coodsz yet. More players said it is broken than said it works. |
 | [Broken](#broken) | 33 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 482 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Not checked yet](#not-checked-yet) | 480 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -138,13 +138,18 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | BetterPerk | 0 works, 1 broken<br>last 2026-11-23 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Dynamic Party Size | 0 works, 1 broken<br>last 2026-11-28 | Mod v1.8.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Faster Construction | 0 works, 1 broken<br>last 2026-11-16 | Mod v1.1.2<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
+| [Fourberie](https://steamcommunity.com/sharedfiles/filedetails/?id=2875710877) | 0 works, 1 broken<br>last 2026-12-08 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| Infinite Smithing Stamina | 0 works, 1 broken<br>last 2026-12-14 | Mod v1.1.0<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | Living Calradia | 0 works, 1 broken<br>last 2026-11-30 | Mod v0.21.146<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [My Little Warband](https://steamcommunity.com/sharedfiles/filedetails/?id=3627538517) | 0 works, 1 broken<br>last 2026-11-28 | Mod v1.2.7<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  | Tested on 0.1.7 / 1.4.8, not yet on 0.1.8. The older setup used My Little Warband v1.2.6/1.4.6 and CoopModPatch. Two players verified troop editing and custom recruiting with the former Coop and Friends Server Tool v1.3.13. Actual recruit prices could exceed the price shown. |
 | Old One Race | 0 works, 1 broken<br>last 2026-11-26 | Mod v1.53.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Procedural Scenes | 0 works, 2 broken<br>last 2026-11-24 | Mod v1.0.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Retinues - Custom Clan and Kingdom Troops](https://steamcommunity.com/sharedfiles/filedetails/?id=3599557394) | 0 works, 2 broken<br>last 2026-11-25 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Not tested in Coop beyond the patch. Patch available: Retinues.CoopCompat by antezorica88, load it after Retinues. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
+| SettlementsChangeCulture | 0 works, 1 broken<br>last 2026-11-30 | Mod v3.0.0<br>Coop v0.1.9-nightly<br>Bannerlord v1.5.7 |  |  |
 | [Tournaments XPanded](https://steamcommunity.com/sharedfiles/filedetails/?id=2892151112) | 0 works, 1 broken<br>last 2026-10-25 | Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
+| [Unlimited Skill Growth](https://steamcommunity.com/sharedfiles/filedetails/?id=3629637305) | 0 works, 1 broken<br>last 2026-11-30 | Mod v1.1.6<br>Coop v0.1.9-nightly<br>Bannerlord v1.5.7 |  |  |
 | War Sails Expanded | 0 works, 1 broken<br>last 2026-12-03 | Mod v0.12.10<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| Women in CalradiaR | 0 works, 1 broken<br>last 2026-12-04 | Mod v10.7.7<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 
 ## Broken
 
@@ -165,13 +170,13 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Calradia Factions Enhanced (CFE)](https://www.nexusmods.com/mountandblade2bannerlord/mods/3762) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [COOP Family](https://steamcommunity.com/sharedfiles/filedetails/?id=3797748062) |  |  | Coop v0.1.6 | COOP Family by S1MA$H, on Steam Workshop 3797748062, made for Coop 0.1.5. Obsolete on Coop 0.1.6, which has family, birth and aging built in. Leave it and birth or aging mods off. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
 | [Detailed Character Creation](https://steamcommunity.com/sharedfiles/filedetails/?id=2886299887) | 1 works, 0 broken<br>last 2026-12-02 | Mod v1.8.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 | Coop v0.1.5 | Broken in Coop; companions are not saved and players can change their own character. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
-| [Empires of Europe 1100](https://steamcommunity.com/sharedfiles/filedetails/?id=2968204274) | 1 works, 1 broken<br>last 2026-12-04 | Coop v0.1.8<br>Bannerlord v1.5.7 | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
+| [Empires of Europe 1100](https://steamcommunity.com/sharedfiles/filedetails/?id=2968204274) | 1 works, 2 broken<br>last 2026-12-12 | Coop v0.1.9<br>Bannerlord v1.5.7 | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Empires of Europe 1700](https://steamcommunity.com/sharedfiles/filedetails/?id=3231544373) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Empires of Europe Americas](https://steamcommunity.com/sharedfiles/filedetails/?id=3655976656) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Europe_LemmyProject](https://steamcommunity.com/sharedfiles/filedetails/?id=2875102059) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | Fast Mode |  |  | Coop v0.1.6 | Optional official module. Coop refuses a player who has it turned on. Turn it off on the host and every player. |
 | [Make Calradia Great Again](https://steamcommunity.com/sharedfiles/filedetails/?id=2910466267) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
-| [Realistic Battle Mod (RBM)](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | 0 works, 4 broken<br>last 2026-12-03 | Mod v4.8.3<br>Coop v0.1.8<br>Bannerlord v1.5.7 | Coop v0.1.6 | Broken in Coop for the campaign economy; combat works. Parties auto buy worn gear, posture and stamina do not sync, and on a Coodsz Host server with only RBM (even the AI module alone) town weapon stocks drain over the first week and never refill and some workshops (Velvet) never produce. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; report by Mistaken., 2026-10-13; Lulu reported the same on 2026-10-07 (old Coop 0.1.5 thread). |
+| [Realistic Battle Mod (RBM)](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | 0 works, 5 broken<br>last 2026-12-04 | Mod v4.8.3<br>Coop v0.1.8<br>Bannerlord v1.5.7 | Coop v0.1.6 | Broken in Coop for the campaign economy; combat works. Parties auto buy worn gear, posture and stamina do not sync, and on a Coodsz Host server with only RBM (even the AI module alone) town weapon stocks drain over the first week and never refill and some workshops (Velvet) never produce. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; report by Mistaken., 2026-10-13; Lulu reported the same on 2026-10-07 (old Coop 0.1.5 thread). |
 | [Realm of Thrones](https://www.nexusmods.com/mountandblade2bannerlord/mods/2907) |  |  | Coop v0.1.6 | Use the Coodsz Realm of Thrones tools with Realm of Thrones 8.1.2, War Sails and Bannerlord 1.4.8. That stack uses its own Coop build. |
 | [Realms Forgotten](https://www.nexusmods.com/mountandblade2bannerlord/mods/4455) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Scum and Villainy](https://www.nexusmods.com/mountandblade2bannerlord/mods/426) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
@@ -394,7 +399,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Fire Arrows - Arrow Volley](https://steamcommunity.com/sharedfiles/filedetails/?id=3542272439) |  |  |  |  |
 | [Fire Lord](https://www.nexusmods.com/mountandblade2bannerlord/mods/795) |  |  |  |  |
 | ForgeMaster |  |  |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
-| [Fourberie](https://steamcommunity.com/sharedfiles/filedetails/?id=2875710877) |  |  |  |  |
 | [Frugal Cavalry](https://www.nexusmods.com/mountandblade2bannerlord/mods/196) |  |  |  |  |
 | [Game Crash Skipper](https://steamcommunity.com/sharedfiles/filedetails/?id=3642009240) |  |  |  |  |
 | [GameMaster](https://steamcommunity.com/sharedfiles/filedetails/?id=3624152079) |  |  |  |  |
@@ -625,7 +629,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Unlanded Clans](https://www.nexusmods.com/mountandblade2bannerlord/mods/5197) |  |  |  |  |
 | [Unlimited Max Attribute](https://steamcommunity.com/sharedfiles/filedetails/?id=2884623310) |  |  |  |  |
 | [Unlimited Party Size](https://steamcommunity.com/sharedfiles/filedetails/?id=2884742048) |  |  |  |  |
-| [Unlimited Skill Growth](https://steamcommunity.com/sharedfiles/filedetails/?id=3629637305) |  |  |  |  |
 | [Unlimited Smithing Stamina](https://steamcommunity.com/sharedfiles/filedetails/?id=3728678212) |  |  |  |  |
 | [UnlimitedCAP](https://steamcommunity.com/sharedfiles/filedetails/?id=2885762785) |  |  |  |  |
 | [UnlimitedPS](https://steamcommunity.com/sharedfiles/filedetails/?id=2885902416) |  |  |  |  |
@@ -678,4 +681,4 @@ Logs and help page (or **Report** on the bar after a game), and pick Works or Br
 GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-Coop-and-Friends/issues/new?template=mod-compat.yml).
 
-610 mods.
+613 mods.
