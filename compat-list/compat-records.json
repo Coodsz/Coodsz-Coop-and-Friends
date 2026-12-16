@@ -2,6 +2,14 @@
   "SchemaVersion": 1,
   "Records": [
     {
+      "Id": "Bannerlord.NearbyTournaments",
+      "Verdict": "Works",
+      "TestedCoopVersion": "v0.1.9",
+      "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
+      "Url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2910268800",
+      "UpdatedAt": "2026-12-15T17:27:51Z"
+    },
+    {
       "Id": "CavalryChargeAI",
       "Verdict": "Works",
       "TestedVersions": [
