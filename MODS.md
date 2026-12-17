@@ -22,10 +22,10 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 78 | No verdict from Coodsz yet. More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 80 | No verdict from Coodsz yet. More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 20 | No verdict from Coodsz yet. More players said it is broken than said it works. |
 | [Broken](#broken) | 35 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 479 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Not checked yet](#not-checked-yet) | 478 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -57,6 +57,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | ArtOfWar | 1 works, 0 broken<br>last 2026-12-08 | Mod v2.0.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Assassin's Creed Combat | 1 works, 0 broken<br>last 2026-10-30 | Mod v0.3.2<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
 | AutoResolveRebalanced | 1 works, 0 broken<br>last 2026-11-25 | Mod v1.57.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| [AutoTrader](https://steamcommunity.com/sharedfiles/filedetails/?id=2875660601) | 1 works, 0 broken<br>last 2026-12-16 | Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [Bahamut's Armory+](https://steamcommunity.com/sharedfiles/filedetails/?id=2875496157) | 1 works, 0 broken<br>last 2026-11-26 | Mod e1.5.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. If a player crashes on start, delete the mod's Shaders folder on that PC. With RBM, use the matching RBM patch. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Balanced Tournament Armor](https://steamcommunity.com/sharedfiles/filedetails/?id=2875978806) | 1 works, 0 broken<br>last 2026-10-28 | Mod v1.2.0<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
 | [Banner Editor](https://www.nexusmods.com/mountandblade2bannerlord/mods/4944) | 1 works, 0 broken<br>last 2026-12-04 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -65,6 +66,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Battle Instinct](https://www.nexusmods.com/mountandblade2bannerlord/mods/13484) | 1 works, 0 broken<br>last 2026-10-24 | Mod v0.7.4<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  | Asked about in the thread; not tested in Coop yet. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | BattleOrderTweaks | 1 works, 0 broken<br>last 2026-12-04 | Mod v1.0.6<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Ben's Armory | 1 works, 0 broken<br>last 2026-12-01 | Mod v1.4.8.119303<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| BestTradePrice | 1 works, 0 broken<br>last 2026-12-16 | Mod v1.0.7<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [Bodyguards](https://steamcommunity.com/sharedfiles/filedetails/?id=2880365016) | 1 works, 0 broken<br>last 2026-11-01 | Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | [Both Perks](https://steamcommunity.com/sharedfiles/filedetails/?id=3615340073) | 1 works, 0 broken<br>last 2026-11-23 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [ButterLib](https://steamcommunity.com/sharedfiles/filedetails/?id=2859232415) | 1 works, 0 broken<br>last 2026-11-13 | Mod v2.12.0<br>Coop v0.1.8<br>Bannerlord v1.4.8 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Library other mods need. It stays on the list; its menus do not run on the dedicated server. |
@@ -232,7 +234,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Auto Resolve Rebalanced](https://www.nexusmods.com/mountandblade2bannerlord/mods/3453) |  |  |  |  |
 | [AutoBlocker](https://www.nexusmods.com/mountandblade2bannerlord/mods/128) |  |  |  |  |
 | [AutoCrossbow](https://steamcommunity.com/sharedfiles/filedetails/?id=3076321142) |  |  |  |  |
-| [AutoTrader](https://steamcommunity.com/sharedfiles/filedetails/?id=2875660601) |  |  |  |  |
 | [B.A.R.D. - Aserai Army Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2879957124) |  |  |  |  |
 | [B.A.R.D. - Battanian Army Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2875101301) |  |  |  |  |
 | [B.A.R.D. - Imperial Army Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2875103010) |  |  |  |  |
@@ -683,4 +684,4 @@ Logs and help page (or **Report** on the bar after a game), and pick Works or Br
 GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-Coop-and-Friends/issues/new?template=mod-compat.yml).
 
-615 mods.
+616 mods.
