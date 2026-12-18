@@ -137,7 +137,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Battlefield Equipment | 0 works, 1 broken<br>last 2026-11-04 | Mod v0.6.0<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | BetterPerk | 0 works, 1 broken<br>last 2026-11-23 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Diplomacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2881380744) | 1 works, 2 broken<br>last 2026-12-05 | Mod v1.5.7<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Known issues, the fork too. Use Coodsz's Diplomacy.CoopCompat right after it on the server and every player. One player saw the vanilla launcher crash with Diplomacy and the patch; mod launchers are fine. Patch available: Diplomacy.CoopCompat. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
-| Dynamic Party Size | 0 works, 1 broken<br>last 2026-11-28 | Mod v1.8.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| Dynamic Party Size | 0 works, 2 broken<br>last 2026-12-17 | Mod v1.8.4<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | Faster Construction | 0 works, 1 broken<br>last 2026-11-16 | Mod v1.1.2<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | [Fourberie](https://steamcommunity.com/sharedfiles/filedetails/?id=2875710877) | 0 works, 1 broken<br>last 2026-12-08 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Grounded Combat Mechanics | 0 works, 1 broken<br>last 2026-12-05 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |

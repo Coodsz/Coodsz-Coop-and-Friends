@@ -264,7 +264,7 @@
     { "id": "Donate Food To Settlement", "name": "Donate Food To Settlement", "status": "Unknown", "workshop": "3669537268", "category": "UI", "works": 0, "broken": 0, "idGuess": true },
     { "id": "Dro's Lighting Improvements", "name": "Dro's Lighting Improvements", "status": "Unknown", "nexus": 6, "category": "Graphics", "works": 0, "broken": 0, "idGuess": true },
     { "id": "DynaCulture", "name": "DynaCulture", "status": "Unknown", "workshop": "2880997722", "category": "Gameplay", "works": 1, "broken": 1, "lastReport": "2026-11-28", "played": {"mod":"v1.7.4","coop":"v0.1.7","game":"v1.4.8"}, "testedWith": ["Bannerlord.Diplomacy","Diplomacy.CoopCompat","DynaCulture.CoopCompat"], "needs": ["DynaCulture.CoopCompat"], "idGuess": true },
-    { "id": "DynamicPartySize", "name": "Dynamic Party Size", "status": "Unknown", "works": 0, "broken": 1, "lastReport": "2026-11-28", "played": {"mod":"v1.8.1","coop":"v0.1.8","game":"v1.5.7"} },
+    { "id": "DynamicPartySize", "name": "Dynamic Party Size", "status": "Unknown", "works": 0, "broken": 2, "lastReport": "2026-12-17", "played": {"mod":"v1.8.4","coop":"v0.1.9","game":"v1.5.7"} },
     { "id": "DynamicTroopReupload", "name": "DynamicTroopReupload", "status": "Unknown", "workshop": "3119116807", "category": "Utility", "works": 0, "broken": 0, "idGuess": true },
     { "id": "Earn Your Banner", "name": "Earn Your Banner", "status": "Unknown", "nexus": 3965, "category": "Gameplay", "works": 0, "broken": 0, "idGuess": true },
     { "id": "East_Asia_Map", "name": "East_Asia_Map", "status": "Unknown", "workshop": "3303418136", "category": "Gameplay", "works": 0, "broken": 0, "idGuess": true },
