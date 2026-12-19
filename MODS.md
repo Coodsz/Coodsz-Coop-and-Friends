@@ -23,7 +23,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
 | [Reported working](#reported-working) | 79 | No verdict from Coodsz yet. More players said it works than said it is broken. |
-| [Reported broken](#reported-broken) | 25 | No verdict from Coodsz yet. More players said it is broken than said it works. |
+| [Reported broken](#reported-broken) | 27 | No verdict from Coodsz yet. More players said it is broken than said it works. |
 | [Broken](#broken) | 35 | Known to break Coop or to stop players from joining. Leave it off. |
 | [Not checked yet](#not-checked-yet) | 478 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
@@ -148,6 +148,8 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Living Calradia | 0 works, 1 broken<br>last 2026-11-30 | Mod v0.21.146<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Minimum Learning Rate | 0 works, 1 broken<br>last 2026-12-18 | Mod v1.1.0<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [My Little Warband](https://steamcommunity.com/sharedfiles/filedetails/?id=3627538517) | 0 works, 1 broken<br>last 2026-11-28 | Mod v1.2.7<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  | Tested on 0.1.7 / 1.4.8, not yet on 0.1.8. The older setup used My Little Warband v1.2.6/1.4.6 and CoopModPatch. Two players verified troop editing and custom recruiting with the former Coop and Friends Server Tool v1.3.13. Actual recruit prices could exceed the price shown. |
+| No Culture Loyalty Penalty | 0 works, 1 broken<br>last 2026-12-15 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| No Negative Culture Penalties | 0 works, 1 broken<br>last 2026-12-15 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Old One Race | 0 works, 1 broken<br>last 2026-11-26 | Mod v1.53.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Procedural Scenes | 0 works, 2 broken<br>last 2026-11-24 | Mod v1.0.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Retinues - Custom Clan and Kingdom Troops](https://steamcommunity.com/sharedfiles/filedetails/?id=3599557394) | 0 works, 2 broken<br>last 2026-11-25 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Not tested in Coop beyond the patch. Patch available: Retinues.CoopCompat by antezorica88, load it after Retinues. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
@@ -688,4 +690,4 @@ Logs and help page (or **Report** on the bar after a game), and pick Works or Br
 GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-Coop-and-Friends/issues/new?template=mod-compat.yml).
 
-620 mods.
+622 mods.
