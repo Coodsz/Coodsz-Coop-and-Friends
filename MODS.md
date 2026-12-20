@@ -22,10 +22,10 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 79 | No verdict from Coodsz yet. More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 77 | No verdict from Coodsz yet. More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 27 | No verdict from Coodsz yet. More players said it is broken than said it works. |
 | [Broken](#broken) | 35 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 478 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Not checked yet](#not-checked-yet) | 480 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -50,7 +50,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | --- | --- | --- | --- | --- |
 | Achievement Enabler | 1 works, 0 broken<br>last 2026-11-05 | Mod v1.0.0<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | [Achievement Unblocker](https://www.nexusmods.com/mountandblade2bannerlord/mods/4587) | 1 works, 0 broken<br>last 2026-11-30 | Mod v1.1.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
-| [Adjustable Leveling](https://steamcommunity.com/sharedfiles/filedetails/?id=2896410558) | 1 works, 0 broken<br>last 2026-11-23 | Mod v1.13.4<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | AIKickNBash | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | AIValuesLife | 1 works, 0 broken<br>last 2026-10-28 | Mod v1.19.0<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
 | [Alive Scenes](https://www.nexusmods.com/mountandblade2bannerlord/mods/8138) | 1 works, 0 broken<br>last 2026-11-13 | Mod v1.2.0<br>Coop v0.1.8<br>Bannerlord v1.4.8 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. |
@@ -86,7 +85,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Encyclopedia Extender Reforged](https://steamcommunity.com/sharedfiles/filedetails/?id=2953564744) | 2 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Encyclopedia Filters Extended](https://steamcommunity.com/sharedfiles/filedetails/?id=2916000111) | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | EpicSieges | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.1.6<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
-| [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2859188632) | 2 works, 1 broken<br>last 2026-12-05 | Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Library other mods need. It stays on the list; its menus do not run on the dedicated server. |
 | Heraldry Studio - Complete Collection | 1 works, 0 broken<br>last 2026-12-02 | Mod v1.7.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Historical Banner Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=2990327671) | 1 works, 0 broken<br>last 2026-10-25 | Mod v1.2.8<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
 | Hold the Line | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -205,6 +203,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Mod | Players | Played on | Checked by Coodsz | Note |
 | --- | --- | --- | --- | --- |
 | [Adjustable Bandits](https://steamcommunity.com/sharedfiles/filedetails/?id=2896450980) |  |  |  |  |
+| [Adjustable Leveling](https://steamcommunity.com/sharedfiles/filedetails/?id=2896410558) | 1 works, 1 broken<br>last 2026-12-19 | Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [Adonnay's Exotic Weaponry](https://steamcommunity.com/sharedfiles/filedetails/?id=2875503961) |  |  |  |  |
 | [Adonnay's Troop Changer](https://steamcommunity.com/sharedfiles/filedetails/?id=2875508967) |  |  |  |  |
 | [Adoption](https://steamcommunity.com/sharedfiles/filedetails/?id=2893279424) |  |  |  |  |
@@ -417,6 +416,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Governors Handle Issues](https://steamcommunity.com/sharedfiles/filedetails/?id=2875226388) |  |  |  |  |
 | [Grow Up And Work](https://www.nexusmods.com/mountandblade2bannerlord/mods/544) |  |  |  |  |
 | [Hairstyles dlx](https://www.nexusmods.com/mountandblade2bannerlord/mods/4762) |  |  |  |  |
+| [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2859188632) | 2 works, 2 broken<br>last 2026-12-19 | Coop v0.1.9<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Library other mods need. It stays on the list; its menus do not run on the dedicated server. |
 | Harvest And Production |  |  |  | Asked about in the thread; not tested in Coop yet. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08. |
 | [Hats and Stuff](https://www.nexusmods.com/mountandblade2bannerlord/mods/4065) |  |  |  |  |
 | [Heal on Kill](https://steamcommunity.com/sharedfiles/filedetails/?id=2875223027) |  |  |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Turn off AI heal on kill in its settings; it can desync battles. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
