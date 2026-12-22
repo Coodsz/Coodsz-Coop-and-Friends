@@ -22,7 +22,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 77 | No verdict from Coodsz yet. More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 78 | No verdict from Coodsz yet. More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 27 | No verdict from Coodsz yet. More players said it is broken than said it works. |
 | [Broken](#broken) | 35 | Known to break Coop or to stop players from joining. Leave it off. |
 | [Not checked yet](#not-checked-yet) | 480 | No verdict from Coodsz yet, and the player reports do not lean either way. |
@@ -90,6 +90,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Hold the Line | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Immersive Battlefields](https://www.nexusmods.com/mountandblade2bannerlord/mods/4633) | 1 works, 0 broken<br>last 2026-11-27 | Mod v3.7.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Battle looks only. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Improved Economy For AI Lords](https://www.nexusmods.com/mountandblade2bannerlord/mods/8698) | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| Improved Garrisons Coop Compat | 1 works, 0 broken<br>last 2026-12-21 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Item Quality Indicator](https://steamcommunity.com/sharedfiles/filedetails/?id=3674878917) | 2 works, 0 broken<br>last 2026-12-17 | Mod v0.0.1<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | ItemQualityVisuals | 1 works, 0 broken<br>last 2026-10-24 | Mod v1.1.5<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
 | Limitless | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -102,7 +103,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Open Source Saddlery](https://steamcommunity.com/sharedfiles/filedetails/?id=3010990914) | 2 works, 0 broken<br>last 2026-11-25 | Mod v2.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Load it after Open Source Armory and before Open Source Weaponry. If a player crashes on start, delete the mod's Shaders folder on that PC. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Open Source Weaponry](https://steamcommunity.com/sharedfiles/filedetails/?id=3010984416) | 3 works, 0 broken<br>last 2026-11-28 | Mod v2.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Load it after Open Source Armory and Saddlery. If a player crashes on start, delete the mod's Shaders folder on that PC. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Party AI Controls Reforged | 1 works, 0 broken<br>last 2026-11-07 | Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
-| [Perfect Fire Arrows](https://www.nexusmods.com/mountandblade2bannerlord/mods/3303) | 3 works, 0 broken<br>last 2026-12-17 | Mod v6.8.0<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. |
+| [Perfect Fire Arrows](https://www.nexusmods.com/mountandblade2bannerlord/mods/3303) | 4 works, 0 broken<br>last 2026-12-21 | Mod v6.8.4<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. On the Coodsz Host working list, run on Coop v0.1.6 servers. The host and every player need the same version. |
 | Player Division Assignment (test build) | 1 works, 0 broken<br>last 2026-12-04 | Mod v1.2.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [POC color randomizer mod](https://www.nexusmods.com/mountandblade2bannerlord/mods/792) | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.4.7<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [PSCoopBridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3806860145) | 1 works, 0 broken<br>last 2026-11-13 | Mod v0.17.6<br>Coop v0.1.8<br>Bannerlord v1.4.8 |  | Legacy bridge for Player Settlement and Agriculture Estate, made for older Coop releases. Support for Coop 0.1.8 is unverified. |
@@ -183,7 +184,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Empires of Europe Americas](https://steamcommunity.com/sharedfiles/filedetails/?id=3655976656) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Europe_LemmyProject](https://steamcommunity.com/sharedfiles/filedetails/?id=2875102059) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | Fast Mode |  |  | Coop v0.1.6 | Optional official module. Coop refuses a player who has it turned on. Turn it off on the host and every player. |
-| [Improved Garrisons](https://steamcommunity.com/sharedfiles/filedetails/?id=2859265386) | 3 works, 1 broken<br>last 2026-11-28 | Coop v0.1.7<br>Bannerlord v1.4.8 | Coop v0.1.5 | Broken. It needs CoopModPatch, which is abandoned and broken. Coodsz, 2026-12-15. |
+| [Improved Garrisons](https://steamcommunity.com/sharedfiles/filedetails/?id=2859265386) | 4 works, 1 broken<br>last 2026-12-21 | Coop v0.1.8<br>Bannerlord v1.5.7 | Coop v0.1.5 | Broken. It needs CoopModPatch, which is abandoned and broken. Coodsz, 2026-12-15. |
 | [Make Calradia Great Again](https://steamcommunity.com/sharedfiles/filedetails/?id=2910466267) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Realistic Battle Mod (RBM)](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | 0 works, 5 broken<br>last 2026-12-04 | Mod v4.8.3<br>Coop v0.1.8<br>Bannerlord v1.5.7 | Coop v0.1.6 | Broken in Coop for the campaign economy; combat works. Parties auto buy worn gear, posture and stamina do not sync, and on a Coodsz Host server with only RBM (even the AI module alone) town weapon stocks drain over the first week and never refill and some workshops (Velvet) never produce. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; report by Mistaken., 2026-10-13; Lulu reported the same on 2026-10-07 (old Coop 0.1.5 thread). |
 | [Realm of Thrones](https://www.nexusmods.com/mountandblade2bannerlord/mods/2907) |  |  | Coop v0.1.6 | Use the Coodsz Realm of Thrones tools with Realm of Thrones 8.1.2, War Sails and Bannerlord 1.4.8. That stack uses its own Coop build. |
@@ -690,4 +691,4 @@ Logs and help page (or **Report** on the bar after a game), and pick Works or Br
 GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-Coop-and-Friends/issues/new?template=mod-compat.yml).
 
-622 mods.
+623 mods.
