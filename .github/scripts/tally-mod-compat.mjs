@@ -538,11 +538,11 @@ export function renderModsPage(doc) {
     ],
     setup: [
       ['Bannerlord', 'v1.5.7'],
-      ['Coop', '[v0.1.8](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/releases/tag/v0.1.8) from GitHub'],
+      ['Coop', '[v0.1.9](https://github.com/Bannerlord-Coop-Team/BannerlordCoop/releases/tag/v0.1.9) from GitHub'],
       ['Dedicated server', '[Bannerlord Coop Dedicated Server Manager](https://github.com/Bannerlord-Coop-Team/BannerlordCoop.DedicatedServer/releases)'],
       ['Tools', '[Coodsz Coop and Friends](https://github.com/Coodsz/Coodsz-Coop-and-Friends/releases/latest)'],
     ],
-    setupNote: 'The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPatch and PSCoopBridge are legacy patches; the Coodsz Coop compatibility pack for 0.1.8 is in development. A check on an older Coop version does not prove a mod works on 0.1.8, so check which Coop version Coodsz checked and what players report.',
+    setupNote: 'The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPatch and PSCoopBridge are legacy patches. A check on an older Coop version does not prove a mod works on 0.1.9, so check which Coop version Coodsz checked and what players report.',
     statuses: COOP_MEANINGS,
     rows,
     report: [
