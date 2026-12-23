@@ -92,6 +92,8 @@ export function buildRecords(mods, reportsByEntry = new Map(), { previous = null
     if (!verdict) continue;
     // Hand kept: the status Coodsz set is the answer; counts that say otherwise give no record.
     if (isHandKept(m) && m.status !== verdict) continue;
+    // Client only never changes from votes (tally-mod-compat.mjs), so a Works or Broken record would disagree with it.
+    if (String(m.status ?? '').trim().toLowerCase() === 'clientonly') continue;
     seen.add(key);
     const reports = reportsByEntry.get(m) ?? [];
     const agree = reports

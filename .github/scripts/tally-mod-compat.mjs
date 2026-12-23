@@ -44,7 +44,6 @@ import { fileURLToPath } from 'node:url';
 import { buildRecords, isVersionText, versionToken, readRecords, writeRecords } from './compat-records.mjs';
 
 export const LABEL = 'mod-compat';
-export const IGNORED_LABELS = ['invalid', 'spam', 'pending'];
 // Set by the report worker only (no issue form adds it), so its Reporter line can be trusted.
 export const REPORT_LABEL = 'mod-report';
 export const TAOM_LABEL = 'taom';
@@ -60,8 +59,8 @@ export const CONFLICT_MIN = 2;
 export const LIST_MAX = 5;
 // Mods almost every list has; they say nothing about which mod works with which.
 export const COMMON_MODS = ['bannerlord.harmony', 'bannerlord.butterlib', 'bannerlord.uiextenderex', 'bannerlord.mboptionscreen', 'coop', 'coopnightly'];
-// The status changes on its own once works - broken reaches this difference.
-export const THRESHOLD = 3;
+// The status changes on its own once works - broken reaches this difference (Coodsz 2026-12-14: one vote ahead is enough).
+export const THRESHOLD = 1;
 
 const KEY_ORDER = ['id', 'name', 'status', 'coop', 'note', 'serverHideAssets', 'workshop', 'nexus', 'category', 'works', 'broken', 'clientOnly', 'lastReport', 'played', 'testedWith', 'conflicts', 'needs', 'idGuess'];
 const ID_PATTERN = /^[\p{L}\p{N}_.\-' ()+&!:]{1,100}$/u;
@@ -120,7 +119,7 @@ export function serialize(originalText, mods) {
 // ---- Issue form ---------------------------------------------------------
 
 /** True when report a was filed after b; the higher issue number breaks a tie. */
-function isNewer(a, b) {
+export function isNewer(a, b) {
   const aDate = String(a.created ?? ''), bDate = String(b.created ?? '');
   if (aDate !== bDate) return aDate > bDate;
   return a.number > b.number;
@@ -175,23 +174,30 @@ export function normalizeResult(value) {
 export function collectReports(issues, { leaveOut = [TAOM_LABEL, AD1259_LABEL, BE_LABEL, ROT_LABEL] } = {}) {
   const latest = new Map();
   const skipped = [];
+  // Open reports still waiting for approval, newest per person and mod, so applyTally can leave a hand verdict alone.
+  const waiting = new Map();
+  const approved = [], openPending = [];
   for (const issue of issues) {
     const labels = (issue.labels ?? []).map(l => (typeof l === 'string' ? l : l.name).toLowerCase());
     if (issue.pull_request || !labels.includes(LABEL)) continue;
-    if (labels.some(l => IGNORED_LABELS.includes(l))) { skipped.push([issue.number, labels.includes('pending') ? 'pending' : 'invalid/spam']); continue; }
-    if (leaveOut.includes(TAOM_LABEL) && labels.includes(TAOM_LABEL)) { skipped.push([issue.number, 'TAOM report']); continue; }
-    if (leaveOut.includes(AD1259_LABEL) && labels.includes(AD1259_LABEL)) { skipped.push([issue.number, 'AD1259 report']); continue; }
-    if (leaveOut.includes(BE_LABEL) && labels.includes(BE_LABEL)) { skipped.push([issue.number, 'Burning Empires report']); continue; }
-    if (leaveOut.includes(ROT_LABEL) && labels.includes(ROT_LABEL)) { skipped.push([issue.number, 'Realm of Thrones report']); continue; }
+    if (labels.includes('invalid') || labels.includes('spam')) { skipped.push([issue.number, labels.includes('pending') ? 'pending' : 'invalid/spam']); continue; }
+    const pending = labels.includes('pending');
+    if (pending) skipped.push([issue.number, 'pending']);
+    // A pending report is logged once as pending; it still runs the checks below to see if it holds a verdict.
+    const skip = why => { if (!pending) skipped.push([issue.number, why]); };
+    if (leaveOut.includes(TAOM_LABEL) && labels.includes(TAOM_LABEL)) { skip('TAOM report'); continue; }
+    if (leaveOut.includes(AD1259_LABEL) && labels.includes(AD1259_LABEL)) { skip('AD1259 report'); continue; }
+    if (leaveOut.includes(BE_LABEL) && labels.includes(BE_LABEL)) { skip('Burning Empires report'); continue; }
+    if (leaveOut.includes(ROT_LABEL) && labels.includes(ROT_LABEL)) { skip('Realm of Thrones report'); continue; }
     const anonymous = labels.includes(REPORT_LABEL);
-    if (issue.user?.type === 'Bot' && !anonymous) { skipped.push([issue.number, 'bot']); continue; }
+    if (issue.user?.type === 'Bot' && !anonymous) { skip('bot'); continue; }
     const f = parseForm(issue.body);
     const result = normalizeResult(f.result);
-    if (!f.modId || !ID_PATTERN.test(f.modId)) { skipped.push([issue.number, 'mod id could not be read']); continue; }
-    if (!result) { skipped.push([issue.number, 'result could not be read']); continue; }
+    if (!f.modId || !ID_PATTERN.test(f.modId)) { skip('mod id could not be read'); continue; }
+    if (!result) { skip('result could not be read'); continue; }
     let user = (issue.user?.login ?? `#${issue.number}`).toLowerCase();
     if (anonymous) {
-      if (!/^anon-[0-9a-f]{8,64}$/.test(f.reporter ?? '')) { skipped.push([issue.number, 'reporter could not be read']); continue; }
+      if (!/^anon-[0-9a-f]{8,64}$/.test(f.reporter ?? '')) { skip('reporter could not be read'); continue; }
       user = f.reporter;
     }
     const key = `${user}|${f.modId.toLowerCase()}`;
@@ -207,16 +213,42 @@ export function collectReports(issues, { leaveOut = [TAOM_LABEL, AD1259_LABEL, B
       // approving an old issue (removing pending) bumps it and would beat a newer vote.
       created: issue.created_at ?? '',
     };
+    if (pending) {
+      // A closed issue never gets approved (auto-approve-reports.mjs skips it), so it must not hold anything.
+      if (issue.state === 'closed') continue;
+      openPending.push(report);
+      const prevWaiting = waiting.get(key);
+      if (!prevWaiting || isNewer(report, prevWaiting)) waiting.set(key, report);
+      continue;
+    }
+    approved.push(report);
     const prev = latest.get(key);
     if (!prev || isNewer(report, prev)) latest.set(key, report);
   }
-  return { reports: [...latest.values()].sort((a, b) => a.number - b.number), skipped };
+  // Only a pending report newer than that person's counted one would change the count once approved.
+  const held = new Set();
+  for (const [key, w] of waiting) {
+    const counted = latest.get(key);
+    if (!counted || isNewer(w, counted)) held.add(w.modId.toLowerCase());
+  }
+  // The TAOM style lists pick each mod id's row themselves (findEntry there), from every approved and pending report.
+  const reports = [...latest.values()].sort((a, b) => a.number - b.number);
+  return { reports, skipped, held, pendingReports: openPending, approvedReports: approved };
 }
 
-/** Hand kept entries (the ones with "coop") never change status on their own. */
+/** collectReports and applyTally in one step, the way main runs them. */
+export function tallyIssues(mods, issues, options) {
+  const { reports, skipped, held } = collectReports(issues, options);
+  return { reports, skipped, held, ...applyTally(mods, reports, held) };
+}
+
+/**
+ * Hand kept entries (the ones with "coop"): Coodsz's verdict and the Coop version he checked it on.
+ * The player votes beat it (Coodsz 2026-12-14), so a lead against it changes the status and drops "coop".
+ */
 export const isManual = e => typeof e.coop === 'string' && e.coop.trim() !== '';
 
-export function applyTally(mods, reports) {
+export function applyTally(mods, reports, held = new Set()) {
   const byId = new Map(mods.map(m => [m.id.toLowerCase(), m]));
   const counts = new Map();
   const added = [], renamed = [];
@@ -256,7 +288,7 @@ export function applyTally(mods, reports) {
     reportsByEntry.set(entry, [...(reportsByEntry.get(entry) ?? []), r]);
   }
 
-  const statusChanges = [];
+  const statusChanges = [], waited = [];
   for (const m of mods) {
     const c = counts.get(m) ?? { works: 0, broken: 0, clientonly: 0, worksLists: [], brokenLists: [], needs: [] };
     m.works = c.works;
@@ -274,14 +306,25 @@ export function applyTally(mods, reports) {
     const conflicts = c.works > 0 ? topIds(c.brokenLists.flat(), CONFLICT_MIN, inWorks) : [];
     setList(m, 'conflicts', conflicts);
     setList(m, 'needs', topIds(c.needs));
-    if (isManual(m)) continue;
+    // Client only says where a mod goes, not whether it works, and only the maintainer sets it, so it stays.
+    if (String(m.status).trim().toLowerCase() === 'clientonly') continue;
+    // A changed vote waits as pending and brings back that player's older vote meanwhile; dropping "coop" on
+    // that would lose Coodsz's verdict for good, so a hand kept entry waits until its pending reports are counted.
+    if (isManual(m) && held.has(String(m.id).toLowerCase())) { waited.push(m.id); continue; }
     let next = m.status;
     if (m.works - m.broken >= THRESHOLD) next = 'Works';
     else if (m.broken - m.works >= THRESHOLD) next = 'Broken';
-    if (next !== m.status) { statusChanges.push([m.id, m.status, next]); m.status = next; }
+    if (String(next).trim().toLowerCase() !== String(m.status).trim().toLowerCase()) {
+      statusChanges.push([m.id, m.status, next]);
+      m.status = next;
+      // No longer the status Coodsz checked, so the tools and the page stop calling it his, and his
+      // note, shown under the new badge, says it is the old check.
+      if (isManual(m) && String(m.note ?? '').trim()) m.note = `Old check on Coop ${withV(m.coop.trim())}. ${m.note.trim()}`;
+      delete m.coop;
+    }
   }
   sortMods(mods);
-  return { added, renamed, statusChanges, reportsByEntry };
+  return { added, renamed, statusChanges, waited, reportsByEntry };
 }
 
 /** The ids of a report's mod list without the mod itself and the mods every list has, once each. */
@@ -445,16 +488,16 @@ const COOP_MEANINGS = [
   ['Works', 'Checked in Coop by Coodsz.'],
   ['Works with issues', 'Checked in Coop by Coodsz. It runs with the fixes the note gives.'],
   ['Client only', 'Only needs to be on the players\' PCs (looks, interface). The server keeps it with its code off.'],
-  ['Reported working', 'No verdict from Coodsz yet. More players said it works than said it is broken.'],
-  ['Reported broken', 'No verdict from Coodsz yet. More players said it is broken than said it works.'],
+  ['Reported working', 'More players said it works than said it is broken.'],
+  ['Reported broken', 'More players said it is broken than said it works.'],
   ['Broken', 'Known to break Coop or to stop players from joining. Leave it off.'],
   [NOT_CHECKED, 'No verdict from Coodsz yet, and the player reports do not lean either way.'],
 ];
 
 /**
- * The status words of an entry. A hand kept Works or Broken ("coop") is Coodsz's verdict. Everything
- * else follows the player reports on the page as soon as they lean one way, while the status the
- * tools show needs THRESHOLD and never moves on a hand kept entry.
+ * The status words of an entry. A hand kept Works or Broken ("coop") is Coodsz's verdict; the tally
+ * drops "coop" once the player votes lean the other way. Everything else follows the player reports
+ * on the page as soon as they lean one way.
  */
 export function coopStatusText(e) {
   const status = String(e.status ?? '').trim().toLowerCase();
@@ -467,7 +510,7 @@ export function coopStatusText(e) {
   return NOT_CHECKED;
 }
 
-/** The Coop version Coodsz checked a hand verdict on. On a hand kept Unknown it only locks the status. */
+/** The Coop version Coodsz checked a hand verdict on. On a hand kept Unknown it only marks the pin, which a vote lead overturns. */
 function coopCheckedCell(e) {
   const verdict = ['works', 'broken', 'clientonly'].includes(String(e.status ?? '').trim().toLowerCase());
   return isManual(e) && verdict ? `Coop ${mdCell(withV(e.coop.trim()))}` : '';
@@ -490,7 +533,7 @@ export function renderModsPage(doc) {
     title: 'Coop and Friends mod list',
     about: [
       'Which mods work with Bannerlord Coop, checked by Coodsz and reported by players. Coodsz Coop and Friends',
-      'and Coodsz Host show the same list. This page is written again on its own from',
+      'shows the same list. This page is written again on its own from',
       '[compat-list/mods.json](compat-list/mods.json) whenever a player report is counted.',
     ],
     setup: [
@@ -572,8 +615,7 @@ async function tally(file, original, doc, { fixture, dryRun, recordsFile }) {
     issues = await fetchIssues(repo, token);
   }
 
-  const { reports, skipped } = collectReports(issues);
-  const { added, renamed, statusChanges, reportsByEntry } = applyTally(doc.mods, reports);
+  const { reports, skipped, added, renamed, statusChanges, waited, reportsByEntry } = tallyIssues(doc.mods, issues);
   const text = serialize(original, doc.mods);
   parseJsonc(text); // make sure the result is valid before writing it
 
@@ -582,6 +624,7 @@ async function tally(file, original, doc, { fixture, dryRun, recordsFile }) {
   for (const id of added) console.log(`  new entry: ${id}`);
   for (const [from, to] of renamed) console.log(`  id fixed: ${from} -> ${to}`);
   for (const [id, from, to] of statusChanges) console.log(`  status: ${id} ${from} -> ${to}`);
+  for (const id of waited) console.log(`  waits for a pending report: ${id}`);
 
   let changed = text !== original;
   console.log(changed ? 'Changed.' : 'No change.');

@@ -10,7 +10,9 @@
   //   status    "Unknown" | "Works" | "Broken" | "ClientOnly"
   //             A hand kept "Works" whose note starts with "Works with issues." runs with the fixes the note gives.
   //   coop      Coop version a hand written verdict was checked with. Entries with "coop" are kept by hand:
-  //             the automatic tally updates their counts but never their status.
+  //             the automatic tally updates their counts; a vote lead against the verdict changes the status and
+  //             drops "coop" (a "ClientOnly" stays; one waits while a player's open pending report is
+  //             newer than that player's counted one).
   //   note      Short explanation shown with the badge.
   //   serverHideAssets  true when the dedicated server crashes on the mod's raw Assets folder. The Coodsz Server
   //             Tool hides that folder in the server copy, players keep theirs. Tools from before this field only
@@ -37,7 +39,7 @@
   //   Every "Mod compatibility" issue (label "mod-compat") is counted from scratch on each change.
   //   Issues labelled "invalid" or "spam" are ignored, and only a person's latest report per mod counts.
   //   "client-only" reports only count in "clientOnly"; the maintainer sets "ClientOnly" by hand.
-  //   works - broken >= 3  -> "Works",  broken - works >= 3  -> "Broken",  otherwise the status stays.
+  //   works - broken >= 1  -> "Works",  broken - works >= 1  -> "Broken",  a tie keeps the status.
   //   A reported mod that is not in the list is added as a new entry.
   //   The script keeps this comment block and rewrites the "mods" array, one entry per line, sorted by name.
   //   It also writes MODS.md in the repository root, the readable page of this list (the tools' Full mod list link).
