@@ -214,8 +214,9 @@ export function collectReports(issues, { leaveOut = [TAOM_LABEL, AD1259_LABEL, B
       created: issue.created_at ?? '',
     };
     if (pending) {
-      // A closed issue never gets approved (auto-approve-reports.mjs skips it), so it must not hold anything.
-      if (issue.state === 'closed') continue;
+      // Closed as not planned is a dropped vote, so it must not hold anything. auto-approve-reports.mjs opens
+      // any other closed one again.
+      if (issue.state === 'closed' && issue.state_reason === 'not_planned') continue;
       openPending.push(report);
       const prevWaiting = waiting.get(key);
       if (!prevWaiting || isNewer(report, prevWaiting)) waiting.set(key, report);

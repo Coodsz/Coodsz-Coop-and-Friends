@@ -4,6 +4,9 @@
 // "suspicious" when a report looks odd; those wait for Coodsz, who approves one by removing
 // "pending" or drops it with "spam" or "invalid".
 //
+// Then it makes the state of every report match: open while the vote waits, closed once it counts or
+// is dropped. The tally reads closed reports too.
+//
 // The wait counts from the issue's last change (updated_at), so a vote a player changed (the worker
 // edits the issue and adds "pending" again) waits a full day again too.
 //
@@ -25,8 +28,10 @@ import { fileURLToPath } from 'node:url';
 export const DEFAULT_WAIT_HOURS = 24;
 export const REPORT_LABEL = 'mod-report';
 export const PENDING_LABEL = 'pending';
+// A report with one of these never counts.
+const DROP_LABELS = ['spam', 'invalid'];
 // A report with any of these stays pending for Coodsz.
-export const HOLD_LABELS = ['suspicious', 'spam', 'invalid'];
+export const HOLD_LABELS = ['suspicious', ...DROP_LABELS];
 
 const labelsOf = issue => (issue.labels ?? []).map(l => (typeof l === 'string' ? l : l.name).toLowerCase());
 
@@ -43,7 +48,7 @@ export function waitReason(issue, now, waitHours) {
   return null;
 }
 
-async function call(fetcher, token, method, url) {
+async function call(fetcher, token, method, url, body) {
   return fetcher(url, {
     method,
     headers: {
@@ -52,14 +57,15 @@ async function call(fetcher, token, method, url) {
       'X-GitHub-Api-Version': '2022-11-28',
       'User-Agent': 'coodsz-auto-approve-reports',
     },
+    ...(body && { body: JSON.stringify(body) }),
   });
 }
 
-/** The open pending mod reports, every page. */
-export async function fetchPending(repo, token, fetcher = fetch) {
+/** The issues in this state (open, closed or all) with all these labels, every page. */
+async function fetchList(repo, token, labels, state, fetcher) {
   const all = [];
   for (let page = 1; ; page++) {
-    const url = `https://api.github.com/repos/${repo}/issues?labels=${REPORT_LABEL},${PENDING_LABEL}&state=open&per_page=100&page=${page}`;
+    const url = `https://api.github.com/repos/${repo}/issues?labels=${labels.join(',')}&state=${state}&per_page=100&page=${page}`;
     const res = await call(fetcher, token, 'GET', url);
     if (!res.ok) throw new Error(`GitHub API ${res.status}: ${await res.text()}`);
     const batch = await res.json();
@@ -78,7 +84,7 @@ export async function fetchIssue(repo, token, number, fetcher = fetch) {
 
 /** Removes pending from every report that waited long enough. The numbers it approved, and the rest with why. */
 export async function autoApprove({ repo, token, fetcher = fetch, now = Date.now(), waitHours = DEFAULT_WAIT_HOURS, dryRun = false }) {
-  const issues = await fetchPending(repo, token, fetcher);
+  const issues = await fetchList(repo, token, [REPORT_LABEL, PENDING_LABEL], 'open', fetcher);
   const approved = [];
   const left = [];
   for (const issue of issues) {
@@ -99,6 +105,35 @@ export async function autoApprove({ repo, token, fetcher = fetch, now = Date.now
   return { approved, left };
 }
 
+/** A vote that is not counted yet and not dropped either: by a label, or by hand with "Close as not planned". */
+function isWaiting(issue) {
+  const labels = labelsOf(issue);
+  return labels.includes(PENDING_LABEL) && !DROP_LABELS.some(l => labels.includes(l)) && issue.state_reason !== 'not_planned';
+}
+
+/**
+ * Opens every report that waits and closes every other one. Reading the closed ones too brings back a vote the
+ * player changed while its issue closed. A failure is only a warning: a failed job would skip the tally of
+ * the reports just approved, and the next run does the rest. The changes it made, as [number, state].
+ */
+export async function matchStates({ repo, token, fetcher = fetch, dryRun = false }) {
+  const changed = [];
+  try {
+    for (const issue of await fetchList(repo, token, [REPORT_LABEL], 'all', fetcher)) {
+      const state = isWaiting(issue) ? 'open' : 'closed';
+      if (issue.pull_request || issue.state === state) continue;
+      if (!dryRun) {
+        const res = await call(fetcher, token, 'PATCH', `https://api.github.com/repos/${repo}/issues/${issue.number}`, { state });
+        if (!res.ok) throw new Error(`GitHub API ${res.status} on #${issue.number}: ${await res.text()}`);
+      }
+      changed.push([issue.number, state]);
+    }
+  } catch (err) {
+    console.log(`::warning::not every report could be opened or closed: ${err.message}`);
+  }
+  return changed;
+}
+
 /** WAIT_HOURS from the environment, or the default when it is missing or not a positive number. */
 export function waitHoursFrom(value) {
   const n = Number(value);
@@ -115,6 +150,7 @@ async function main() {
   for (const n of approved) console.log(`  approved #${n}`);
   for (const [n, why] of left) console.log(`  #${n}: ${why}`);
   if (process.env.GITHUB_OUTPUT) fs.appendFileSync(process.env.GITHUB_OUTPUT, `approved=${dryRun ? 0 : approved.length}\n`);
+  for (const [n, state] of await matchStates({ repo, token, dryRun })) console.log(`  ${state} #${n}`);
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === fs.realpathSync(process.argv[1])) {
