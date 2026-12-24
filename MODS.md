@@ -23,9 +23,9 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
 | [Reported working](#reported-working) | 84 | More players said it works than said it is broken. |
-| [Reported broken](#reported-broken) | 31 | More players said it is broken than said it works. |
+| [Reported broken](#reported-broken) | 32 | More players said it is broken than said it works. |
 | [Broken](#broken) | 32 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 480 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Not checked yet](#not-checked-yet) | 479 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -144,7 +144,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | BetterPerk | 0 works, 1 broken<br>last 2026-11-23 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Castle Market Towns | 0 works, 1 broken<br>last 2026-12-17 | Mod v1.5.1<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | CompanionDynasties | 0 works, 1 broken<br>last 2026-12-22 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
-| [Diplomacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2881380744) | 1 works, 3 broken<br>last 2026-12-16 | Mod v1.5.7<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Known issues, the fork too. Use Coodsz's Diplomacy.CoopCompat right after it on the server and every player. One player saw the vanilla launcher crash with Diplomacy and the patch; mod launchers are fine. Patch available: Diplomacy.CoopCompat. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [Diplomacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2881380744) | 2 works, 3 broken<br>last 2026-12-23 | Mod v1.5.7<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Known issues, the fork too. Use Coodsz's Diplomacy.CoopCompat right after it on the server and every player. One player saw the vanilla launcher crash with Diplomacy and the patch; mod launchers are fine. Patch available: Diplomacy.CoopCompat. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Dynamic Party Size | 0 works, 2 broken<br>last 2026-12-17 | Mod v1.8.4<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | Faster Construction | 0 works, 1 broken<br>last 2026-11-16 | Mod v1.1.2<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | [Fourberie](https://steamcommunity.com/sharedfiles/filedetails/?id=2875710877) | 0 works, 1 broken<br>last 2026-12-08 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -156,6 +156,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Living Calradia | 0 works, 1 broken<br>last 2026-11-30 | Mod v0.21.146<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Minimum Learning Rate | 0 works, 1 broken<br>last 2026-12-18 | Mod v1.1.0<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [My Little Warband](https://steamcommunity.com/sharedfiles/filedetails/?id=3627538517) | 0 works, 1 broken<br>last 2026-11-28 | Mod v1.2.7<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  | Old check on Coop v0.1.7. Tested on 0.1.7 / 1.4.8, not yet on 0.1.8. The older setup used My Little Warband v1.2.6/1.4.6 and CoopModPatch. Two players verified troop editing and custom recruiting with the former Coop and Friends Server Tool v1.3.13. Actual recruit prices could exceed the price shown. |
+| NewClans | 0 works, 1 broken<br>last 2026-12-23 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | No Culture Loyalty Penalty | 0 works, 1 broken<br>last 2026-12-15 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | No Negative Culture Penalties | 0 works, 1 broken<br>last 2026-12-15 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Old One Race | 0 works, 1 broken<br>last 2026-11-26 | Mod v1.53.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -193,7 +194,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Europe_LemmyProject](https://steamcommunity.com/sharedfiles/filedetails/?id=2875102059) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | Fast Mode |  |  | Coop v0.1.6 | Optional official module. Coop refuses a player who has it turned on. Turn it off on the host and every player. |
 | [Make Calradia Great Again](https://steamcommunity.com/sharedfiles/filedetails/?id=2910466267) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
-| [Realistic Battle Mod (RBM)](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | 0 works, 5 broken<br>last 2026-12-04 | Mod v4.8.3<br>Coop v0.1.8<br>Bannerlord v1.5.7 | Coop v0.1.6 | Broken in Coop for the campaign economy; combat works. Parties auto buy worn gear, posture and stamina do not sync, and on a Coodsz Host server with only RBM (even the AI module alone) town weapon stocks drain over the first week and never refill and some workshops (Velvet) never produce. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; report by Mistaken., 2026-10-13; Lulu reported the same on 2026-10-07 (old Coop 0.1.5 thread). |
+| [Realistic Battle Mod (RBM)](https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492) | 0 works, 6 broken<br>last 2026-12-23 | Mod v4.8.6<br>Coop v0.1.9<br>Bannerlord v1.5.7 | Coop v0.1.6 | Broken in Coop for the campaign economy; combat works. Parties auto buy worn gear, posture and stamina do not sync, and on a Coodsz Host server with only RBM (even the AI module alone) town weapon stocks drain over the first week and never refill and some workshops (Velvet) never produce. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; report by Mistaken., 2026-10-13; Lulu reported the same on 2026-10-07 (old Coop 0.1.5 thread). |
 | [Realm of Thrones](https://www.nexusmods.com/mountandblade2bannerlord/mods/2907) |  |  | Coop v0.1.6 | Use the Coodsz Realm of Thrones tools with Realm of Thrones 8.1.2, War Sails and Bannerlord 1.4.8. That stack uses its own Coop build. |
 | [Realms Forgotten](https://www.nexusmods.com/mountandblade2bannerlord/mods/4455) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
 | [Scum and Villainy](https://www.nexusmods.com/mountandblade2bannerlord/mods/426) |  |  | Coop v0.1.6 | Overhaul. This overhaul has no verified Coop setup. Confirmed by Coodsz, 2026-10-24. |
@@ -512,7 +513,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | MoreNationsRemastered COOP Fix |  |  |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. The Coop fix for More Nations Remastered. Use both together. |
 | [Morgana The Chosen One](https://steamcommunity.com/sharedfiles/filedetails/?id=2885179107) |  |  |  |  |
 | [Native Female Troops](https://steamcommunity.com/sharedfiles/filedetails/?id=2884724013) |  |  |  |  |
-| NewClans |  |  |  |  |
 | [Nicanor The Steppe Nomad](https://steamcommunity.com/sharedfiles/filedetails/?id=2887553628) |  |  |  |  |
 | [No Smithing Stamina Cost](https://steamcommunity.com/sharedfiles/filedetails/?id=3582354036) |  |  |  |  |
 | [No Time Limit](https://steamcommunity.com/sharedfiles/filedetails/?id=2882021409) |  |  |  |  |

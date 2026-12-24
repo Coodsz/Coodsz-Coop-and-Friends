@@ -98,14 +98,15 @@
       "Id": "RBM",
       "Verdict": "Broken",
       "TestedVersions": [
+        "v4.8.6",
         "v4.8.3",
         "v4.3.5",
         "v4.5.4"
       ],
       "TestedCoopVersion": "v0.1.8",
-      "Notes": "0 players reported works, 5 broken, with the Coodsz tools.",
+      "Notes": "0 players reported works, 6 broken, with the Coodsz tools.",
       "Url": "https://steamcommunity.com/sharedfiles/filedetails/?id=2859251492",
-      "UpdatedAt": "2026-12-04T15:17:33Z"
+      "UpdatedAt": "2026-12-23T21:23:21Z"
     }
   ]
 }
