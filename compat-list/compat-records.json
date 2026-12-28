@@ -21,16 +21,6 @@
       "UpdatedAt": "2026-12-15T17:27:51Z"
     },
     {
-      "Id": "CavalryChargeAI",
-      "Verdict": "Works",
-      "TestedVersions": [
-        "v1.0.0"
-      ],
-      "TestedCoopVersion": "v0.1.8",
-      "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
-      "UpdatedAt": "2026-12-02T01:28:04Z"
-    },
-    {
       "Id": "DismembermentPlus",
       "Verdict": "Works",
       "TestedCoopVersion": "v0.1.8",

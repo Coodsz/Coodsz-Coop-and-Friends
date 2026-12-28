@@ -73,7 +73,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Calradia Rising Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=3469351983) | 1 works, 0 broken<br>last 2026-11-01 | Mod v1.3.13<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | Calradia18Realms | 1 works, 0 broken<br>last 2026-11-26 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Camel Troops and Aserai Overhaul](https://steamcommunity.com/sharedfiles/filedetails/?id=2887096699) | 1 works, 0 broken<br>last 2026-11-01 | Mod v1.2.9<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
-| Cavalry Charge AI | 3 works, 0 broken<br>last 2026-12-02 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| Cavalry Charge AI | 3 works, 1 broken<br>last 2026-12-27 | Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [CC's Banners](https://steamcommunity.com/sharedfiles/filedetails/?id=2877445271) | 2 works, 0 broken<br>last 2026-12-23 | Mod v3.5.2<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Clan Tier Expanded | 1 works, 0 broken<br>last 2026-12-02 | Mod v1.1.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Cleave Dismemberment | 1 works, 0 broken<br>last 2026-12-25 | Mod v1.0.2<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
