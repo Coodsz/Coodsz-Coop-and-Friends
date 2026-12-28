@@ -22,7 +22,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 90 | More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 91 | More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 32 | More players said it is broken than said it works. |
 | [Broken](#broken) | 32 | Known to break Coop or to stop players from joining. Leave it off. |
 | [Not checked yet](#not-checked-yet) | 477 | No verdict from Coodsz yet, and the player reports do not lean either way. |
@@ -107,6 +107,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | LOTRLOME_Armory | 1 works, 0 broken<br>last 2026-11-26 | Mod e1.5.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Minor Faction Tavern Troops (DLC) | 1 works, 0 broken<br>last 2026-11-29 | Mod v1.4.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [MoreArenas](https://steamcommunity.com/sharedfiles/filedetails/?id=2875080792) | 1 works, 0 broken<br>last 2026-12-09 | Mod e1.5.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| New Female Armor_AB | 1 works, 0 broken<br>last 2026-12-27 | Mod v1.3.13<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [No Companion Limit](https://steamcommunity.com/sharedfiles/filedetails/?id=3645166294) | 2 works, 0 broken<br>last 2026-12-02 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Open Source Armory](https://steamcommunity.com/sharedfiles/filedetails/?id=3011479883) | 3 works, 0 broken<br>last 2026-11-28 | Mod v2.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Load Open Source Armory, then Saddlery, then Weaponry. If a player crashes on start, delete the mod's Shaders folder on that PC. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Open Source Saddlery](https://steamcommunity.com/sharedfiles/filedetails/?id=3010990914) | 2 works, 0 broken<br>last 2026-11-25 | Mod v2.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Load it after Open Source Armory and before Open Source Weaponry. If a player crashes on start, delete the mod's Shaders folder on that PC. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
@@ -702,4 +703,4 @@ Logs and help page (or **Report** on the bar after a game), and pick Works or Br
 GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-Coop-and-Friends/issues/new?template=mod-compat.yml).
 
-634 mods.
+635 mods.
