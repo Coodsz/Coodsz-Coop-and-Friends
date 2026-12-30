@@ -37,6 +37,17 @@
       "UpdatedAt": "2026-12-21T18:56:13Z"
     },
     {
+      "Id": "ItemQualityIndicator",
+      "Verdict": "Works",
+      "TestedVersions": [
+        "v0.0.1"
+      ],
+      "TestedCoopVersion": "v0.1.9",
+      "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
+      "Url": "https://steamcommunity.com/sharedfiles/filedetails/?id=3674878917",
+      "UpdatedAt": "2026-12-29T22:26:59Z"
+    },
+    {
       "Id": "OpenSourceArmory",
       "Verdict": "Works",
       "TestedVersions": [
