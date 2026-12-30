@@ -22,10 +22,10 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 92 | More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 93 | More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 32 | More players said it is broken than said it works. |
 | [Broken](#broken) | 32 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 476 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Not checked yet](#not-checked-yet) | 475 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -130,6 +130,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | SettlementMap | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.0.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | SiegeAIFix | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.10.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | SiegeEngines_Extended_Vanilla+ | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.2.12<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| [Swadian Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=2875090166) | 1 works, 0 broken<br>last 2026-12-28 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. If a player crashes on start, delete the mod's Shaders folder on that PC. With RBM, use the matching RBM patch. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | TalkAndLearn | 1 works, 0 broken<br>last 2026-11-26 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | TierVisual | 1 works, 0 broken<br>last 2026-12-23 | Mod v1.4.6<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [Total War Music](https://steamcommunity.com/sharedfiles/filedetails/?id=3404180590) | 1 works, 0 broken<br>last 2026-11-28 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -610,7 +611,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Super Speed](https://steamcommunity.com/sharedfiles/filedetails/?id=2875225186) |  |  |  |  |
 | [Supply Lines](https://www.nexusmods.com/mountandblade2bannerlord/mods/2266) |  |  |  |  |
 | [Surrender Tweaks](https://steamcommunity.com/sharedfiles/filedetails/?id=2859900052) |  |  |  |  |
-| [Swadian Armoury](https://steamcommunity.com/sharedfiles/filedetails/?id=2875090166) |  |  |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. If a player crashes on start, delete the mod's Shaders folder on that PC. With RBM, use the matching RBM patch. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Swadian Armoury RBM](https://steamcommunity.com/sharedfiles/filedetails/?id=2883563167) |  |  |  |  |
 | [Tales from the Age of Men](https://www.nexusmods.com/mountandblade2bannerlord/mods/7748) |  |  |  |  |
 | Tavern Recruiters |  |  |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. By Sannech, made for Coop (Bannerlord 1.4.8 and Coop 0.1.6). Hire troops through the tavern; the server sets it up in its .json config. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08; old Coop 0.1.5 compatibility thread. |
