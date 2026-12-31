@@ -23,7 +23,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
 | [Reported working](#reported-working) | 96 | More players said it works than said it is broken. |
-| [Reported broken](#reported-broken) | 33 | More players said it is broken than said it works. |
+| [Reported broken](#reported-broken) | 34 | More players said it is broken than said it works. |
 | [Broken](#broken) | 32 | Known to break Coop or to stop players from joining. Leave it off. |
 | [Not checked yet](#not-checked-yet) | 473 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
@@ -162,6 +162,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Faster Construction | 0 works, 1 broken<br>last 2026-11-16 | Mod v1.1.2<br>Coop v0.1.7<br>Bannerlord v1.4.8 |  |  |
 | [Fourberie](https://steamcommunity.com/sharedfiles/filedetails/?id=2875710877) | 0 works, 1 broken<br>last 2026-12-08 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Grounded Combat Mechanics | 0 works, 1 broken<br>last 2026-12-05 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| GwynMyLittleWarbandEdition3C17 | 0 works, 1 broken<br>last 2026-12-30 | Mod v3.8.54<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Hot Scenes Position Switcher | 0 works, 1 broken<br>last 2026-12-21 | Mod v0.9.8<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [HotScenes](https://www.nexusmods.com/mountandblade2bannerlord/mods/10103) | 0 works, 1 broken<br>last 2026-12-21 | Mod v2.0.1<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Infinite Smithing Stamina | 0 works, 1 broken<br>last 2026-12-14 | Mod v1.1.0<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
@@ -705,4 +706,4 @@ Logs and help page (or **Report** on the bar after a game), and pick Works or Br
 GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-Coop-and-Friends/issues/new?template=mod-compat.yml).
 
-637 mods.
+638 mods.
