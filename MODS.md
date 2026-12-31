@@ -42,7 +42,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Mod | Players | Played on | Checked by Coodsz | Note |
 | --- | --- | --- | --- | --- |
 | [Better Exception Window](https://steamcommunity.com/sharedfiles/filedetails/?id=2875478172) |  |  |  | Worked in the Realm of Thrones test. A client crash window; Coop 0.1.8 on Bannerlord 1.5.7 still needs its own test. |
-| [Xorberax's Legacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2875138158) | 1 works, 1 broken<br>last 2026-10-28 | Coop v0.1.6<br>Bannerlord v1.4.8 | Coop v0.1.5 | Its code crashes a dedicated server, so the server keeps it in the list with its code off. Players keep it on. Turn off Unit Training and Scholars in MCM. Banking needs Nuggets' Bank patch; without it turn Banking off. Patch available: Nuggets' Agriculture Estate and Xorberax Bank patch. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
+| [Xorberax's Legacy](https://steamcommunity.com/sharedfiles/filedetails/?id=2875138158) | 2 works, 1 broken<br>last 2026-12-30 | Coop v0.1.9<br>Bannerlord v1.5.7 | Coop v0.1.5 | Its code crashes a dedicated server, so the server keeps it in the list with its code off. Players keep it on. Turn off Unit Training and Scholars in MCM. Banking needs Nuggets' Bank patch; without it turn Banking off. Patch available: Nuggets' Agriculture Estate and Xorberax Bank patch. Sources: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
 
 ## Reported working
 
