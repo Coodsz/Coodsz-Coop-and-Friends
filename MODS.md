@@ -22,10 +22,10 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 95 | More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 96 | More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 33 | More players said it is broken than said it works. |
 | [Broken](#broken) | 32 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 474 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Not checked yet](#not-checked-yet) | 473 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -108,6 +108,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Limitless Coop Compat | 1 works, 0 broken<br>last 2026-12-02 | Mod v1.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | LOTRLOME_Armory | 1 works, 0 broken<br>last 2026-11-26 | Mod e1.5.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Minor Faction Tavern Troops (DLC) | 1 works, 0 broken<br>last 2026-11-29 | Mod v1.4.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| [Mod Configuration Menu (MCM)](https://www.nexusmods.com/mountandblade2bannerlord/mods/612) | 2 works, 1 broken<br>last 2026-12-30 | Mod v5.13.1<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | MCM 5.13.1 has a Bannerlord 1.5.7 build. Host settings sync with Coop 0.1.8 is unverified. |
 | [MoreArenas](https://steamcommunity.com/sharedfiles/filedetails/?id=2875080792) | 1 works, 0 broken<br>last 2026-12-09 | Mod e1.5.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | New Female Armor_AB | 1 works, 0 broken<br>last 2026-12-27 | Mod v1.3.13<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [No Companion Limit](https://steamcommunity.com/sharedfiles/filedetails/?id=3645166294) | 2 works, 0 broken<br>last 2026-12-02 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
@@ -503,7 +504,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Mix and Match Weapon Pack](https://www.nexusmods.com/mountandblade2bannerlord/mods/3780) |  |  |  |  |
 | [Mixed Gender Troops](https://www.nexusmods.com/mountandblade2bannerlord/mods/12) |  |  |  |  |
 | [MixMashChineseFantasyArmorPack](https://steamcommunity.com/sharedfiles/filedetails/?id=3167500438) |  |  |  |  |
-| [Mod Configuration Menu (MCM)](https://www.nexusmods.com/mountandblade2bannerlord/mods/612) | 1 works, 1 broken<br>last 2026-12-16 | Coop v0.1.7<br>Bannerlord v1.5.7 |  | MCM 5.13.1 has a Bannerlord 1.5.7 build. Host settings sync with Coop 0.1.8 is unverified. |
 | [ModLib](https://www.nexusmods.com/mountandblade2bannerlord/mods/592) |  |  |  |  |
 | Modular Smithing 2 | 1 works, 1 broken<br>last 2026-12-01 | Mod v0.9.43<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [MolochsDuels](https://steamcommunity.com/sharedfiles/filedetails/?id=2880161030) |  |  |  |  |
