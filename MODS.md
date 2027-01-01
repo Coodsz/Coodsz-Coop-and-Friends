@@ -22,7 +22,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 96 | More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 97 | More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 34 | More players said it is broken than said it works. |
 | [Broken](#broken) | 32 | Known to break Coop or to stop players from joining. Leave it off. |
 | [Not checked yet](#not-checked-yet) | 473 | No verdict from Coodsz yet, and the player reports do not lean either way. |
@@ -107,6 +107,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Limitless | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Limitless Coop Compat | 1 works, 0 broken<br>last 2026-12-02 | Mod v1.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | LOTRLOME_Armory | 1 works, 0 broken<br>last 2026-11-26 | Mod e1.5.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| Map Borders Expanded | 1 works, 0 broken<br>last 2026-12-31 | Mod v1.3.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Minor Faction Tavern Troops (DLC) | 1 works, 0 broken<br>last 2026-11-29 | Mod v1.4.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Mod Configuration Menu (MCM)](https://www.nexusmods.com/mountandblade2bannerlord/mods/612) | 2 works, 1 broken<br>last 2026-12-30 | Mod v5.13.1<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | MCM 5.13.1 has a Bannerlord 1.5.7 build. Host settings sync with Coop 0.1.8 is unverified. |
 | [MoreArenas](https://steamcommunity.com/sharedfiles/filedetails/?id=2875080792) | 1 works, 0 broken<br>last 2026-12-09 | Mod e1.5.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -122,7 +123,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [PSCoopBridge](https://steamcommunity.com/sharedfiles/filedetails/?id=3806860145) | 1 works, 0 broken<br>last 2026-11-13 | Mod v0.17.6<br>Coop v0.1.8<br>Bannerlord v1.4.8 |  | Old check on Coop v0.1.6. Legacy bridge for Player Settlement and Agriculture Estate, made for older Coop releases. Support for Coop 0.1.8 is unverified. |
 | [Quick Nearby Tournaments](https://steamcommunity.com/sharedfiles/filedetails/?id=2910268800) | 3 works, 0 broken<br>last 2026-12-15 | Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [Raise your Banner](https://www.nexusmods.com/mountandblade2bannerlord/mods/3253) | 3 works, 1 broken<br>last 2026-12-21 | Mod v17.0.9<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Load Banner Fix before it. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Might crash when another party joins a battle in progress (not confirmed). Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
-| [Raise your Torch](https://www.nexusmods.com/mountandblade2bannerlord/mods/3289) | 3 works, 0 broken<br>last 2026-11-27 | Mod v7.3.7<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Battle looks only. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Might crash when another party joins a battle in progress (not confirmed). Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
+| [Raise your Torch](https://www.nexusmods.com/mountandblade2bannerlord/mods/3289) | 3 works, 1 broken<br>last 2026-12-31 | Mod v7.2.9<br>Bannerlord v1.5.8 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Battle looks only. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager and apply this change only to the server copy. Players keep theirs, don't delete it. Might crash when another party joins a battle in progress (not confirmed). Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest); old Coop 0.1.5 compatibility thread. |
 | [Realistic Weather](https://steamcommunity.com/sharedfiles/filedetails/?id=2862531759) | 2 works, 0 broken<br>last 2026-11-27 | Mod v1.4.9<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Remote Settlement Management | 1 works, 0 broken<br>last 2026-12-04 | Mod v0.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Royal Armoury - Buy Top-Tier Gear in Town Keeps | 1 works, 0 broken<br>last 2026-12-28 | Mod v1.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -706,4 +707,4 @@ Logs and help page (or **Report** on the bar after a game), and pick Works or Br
 GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-Coop-and-Friends/issues/new?template=mod-compat.yml).
 
-638 mods.
+639 mods.
