@@ -22,10 +22,10 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 97 | More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 98 | More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 34 | More players said it is broken than said it works. |
 | [Broken](#broken) | 32 | Known to break Coop or to stop players from joining. Leave it off. |
-| [Not checked yet](#not-checked-yet) | 473 | No verdict from Coodsz yet, and the player reports do not lean either way. |
+| [Not checked yet](#not-checked-yet) | 472 | No verdict from Coodsz yet, and the player reports do not lean either way. |
 
 **Players** is how many players reported the mod works, is broken or is client only, and the day of the newest report.
 **Played on** is the mod, Coop and Bannerlord version of the newest report.
@@ -94,6 +94,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | Free Companies of Calradia | 1 works, 0 broken<br>last 2026-12-25 | Mod v1.0.0<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2859188632) | 3 works, 2 broken<br>last 2026-12-29 | Coop v0.1.9<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Library other mods need. It stays on the list; its menus do not run on the dedicated server. |
 | [Heal on Kill](https://steamcommunity.com/sharedfiles/filedetails/?id=2875223027) | 1 works, 0 broken<br>last 2026-12-28 | Coop v0.1.9<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Turn off AI heal on kill in its settings; it can desync battles. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
+| [Helmet Hair Cover Continued Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2875645408) | 1 works, 0 broken<br>last 2027-01-01 | Mod v3.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Heraldry Studio - Complete Collection | 2 works, 1 broken<br>last 2026-12-29 | Mod v1.8.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Historical Banner Icons](https://steamcommunity.com/sharedfiles/filedetails/?id=2990327671) | 1 works, 0 broken<br>last 2026-10-25 | Mod v1.2.8<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
 | Hold the Line | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -443,7 +444,6 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Hats and Stuff](https://www.nexusmods.com/mountandblade2bannerlord/mods/4065) |  |  |  |  |
 | [Heal on Still](https://steamcommunity.com/sharedfiles/filedetails/?id=3495544611) |  |  |  |  |
 | [Helmet Hair Cover Continued Base](https://steamcommunity.com/sharedfiles/filedetails/?id=2875645009) |  |  |  |  |
-| [Helmet Hair Cover Continued Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2875645408) |  |  |  |  |
 | [Helmet Hair Cover Tweaks Expanded](https://steamcommunity.com/sharedfiles/filedetails/?id=3482852301) |  |  |  |  |
 | [Hideout Player Party Limit Removed](https://www.nexusmods.com/mountandblade2bannerlord/mods/35) |  |  |  |  |
 | [Hideout Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2879876957) |  |  |  |  |
