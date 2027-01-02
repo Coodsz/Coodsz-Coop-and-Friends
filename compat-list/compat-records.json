@@ -21,6 +21,16 @@
       "UpdatedAt": "2026-12-15T17:27:51Z"
     },
     {
+      "Id": "DedicatedServer.IGCoopCompat",
+      "Verdict": "Works",
+      "TestedVersions": [
+        "v1.0.0"
+      ],
+      "TestedCoopVersion": "v0.1.8",
+      "Notes": "3 players reported works, 0 broken, with the Coodsz tools.",
+      "UpdatedAt": "2027-01-01T13:46:01Z"
+    },
+    {
       "Id": "DismembermentPlus",
       "Verdict": "Works",
       "TestedCoopVersion": "v0.1.8",

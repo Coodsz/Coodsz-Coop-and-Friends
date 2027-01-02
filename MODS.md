@@ -22,7 +22,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Works](#works) | 1 | Checked in Coop by Coodsz. |
 | Works with issues | 0 | Checked in Coop by Coodsz. It runs with the fixes the note gives. |
 | [Client only](#client-only) | 2 | Only needs to be on the players' PCs (looks, interface). The server keeps it with its code off. |
-| [Reported working](#reported-working) | 98 | More players said it works than said it is broken. |
+| [Reported working](#reported-working) | 100 | More players said it works than said it is broken. |
 | [Reported broken](#reported-broken) | 34 | More players said it is broken than said it works. |
 | [Broken](#broken) | 32 | Known to break Coop or to stop players from joining. Leave it off. |
 | [Not checked yet](#not-checked-yet) | 472 | No verdict from Coodsz yet, and the player reports do not lean either way. |
@@ -77,6 +77,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [CC's Banners](https://steamcommunity.com/sharedfiles/filedetails/?id=2877445271) | 2 works, 0 broken<br>last 2026-12-23 | Mod v3.5.2<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Clan Tier Expanded | 1 works, 0 broken<br>last 2026-12-02 | Mod v1.1.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Cleave Dismemberment | 1 works, 0 broken<br>last 2026-12-25 | Mod v1.0.2<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
+| Combat Tweaks | 1 works, 0 broken<br>last 2027-01-01 | Mod v1.2.2<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Companion & Party Limits Expanded | 1 works, 0 broken<br>last 2026-12-04 | Mod v1.0.5<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | Companion Autonomy | 1 works, 0 broken<br>last 2026-12-01 | Mod v1.2.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [COOP Server Settings Lock](https://steamcommunity.com/sharedfiles/filedetails/?id=3794802607) | 1 works, 0 broken<br>last 2026-10-29 | Coop v0.1.6<br>Bannerlord v1.4.8 |  | Old check on Coop v0.1.6. Retired and not needed. By S1MA$H. It is gone from the Workshop, Nexus and ModDB and is no longer part of the Coodsz setup. Coop checks that the host and the players load the same mods, so the host and every player turn it off together. For Coop 0.1.8 use the official Bannerlord Coop Dedicated Server Manager. Source: Coodsz, 2026-10-29. |
@@ -92,6 +93,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | EpicSieges | 1 works, 0 broken<br>last 2026-11-27 | Mod v1.1.6<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | ForgeMaster | 1 works, 0 broken<br>last 2026-12-25 | Mod v1.8.1<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. BannerCraft, ForgeMaster and Modular Smithing 2 work together. With all three the Smelt tab gets stuck; switch tabs with Q and E. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | Free Companies of Calradia | 1 works, 0 broken<br>last 2026-12-25 | Mod v1.0.0<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
+| GyeolQuickTrade | 1 works, 0 broken<br>last 2027-01-01 | Mod v0.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Harmony](https://steamcommunity.com/sharedfiles/filedetails/?id=2859188632) | 3 works, 2 broken<br>last 2026-12-29 | Coop v0.1.9<br>Bannerlord v1.5.7 |  | Older Coop evidence (v0.1.6). Not yet tested on 0.1.8. Library other mods need. It stays on the list; its menus do not run on the dedicated server. |
 | [Heal on Kill](https://steamcommunity.com/sharedfiles/filedetails/?id=2875223027) | 1 works, 0 broken<br>last 2026-12-28 | Coop v0.1.9<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Turn off AI heal on kill in its settings; it can desync battles. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Helmet Hair Cover Continued Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=2875645408) | 1 works, 0 broken<br>last 2027-01-01 | Mod v3.1.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
@@ -101,7 +103,7 @@ The Steam Workshop Coop build is for the older Bannerlord 1.4.8 stack. CoopModPa
 | [Immersive Battlefields](https://www.nexusmods.com/mountandblade2bannerlord/mods/4633) | 1 works, 0 broken<br>last 2026-11-27 | Mod v3.7.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Comes with the Coodsz tools. Battle looks only. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | [Improved Economy For AI Lords](https://www.nexusmods.com/mountandblade2bannerlord/mods/8698) | 1 works, 0 broken<br>last 2026-12-02 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Improved Garrisons](https://steamcommunity.com/sharedfiles/filedetails/?id=2859265386) | 4 works, 1 broken<br>last 2026-12-21 | Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
-| Improved Garrisons Coop Compat | 2 works, 0 broken<br>last 2026-12-22 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
+| Improved Garrisons Coop Compat | 3 works, 0 broken<br>last 2027-01-01 | Mod v1.0.0<br>Coop v0.1.8<br>Bannerlord v1.5.7 |  |  |
 | [Item Quality Indicator](https://steamcommunity.com/sharedfiles/filedetails/?id=3674878917) | 3 works, 0 broken<br>last 2026-12-29 | Mod v0.0.1<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  | Old check on Coop v0.1.5. Older Coop evidence (v0.1.5). Not yet tested on 0.1.8. Interface mod; works in Coop. Source: Coodsz Coop 0.1.6 compatibility thread, 2026-10-08 (tested on Coop 0.1.5, retest). |
 | ItemQualityTiers | 1 works, 0 broken<br>last 2026-12-23 | Mod v0.1.0<br>Coop v0.1.9<br>Bannerlord v1.5.7 |  |  |
 | ItemQualityVisuals | 1 works, 0 broken<br>last 2026-10-24 | Mod v1.1.5<br>Coop v0.1.6<br>Bannerlord v1.4.8 |  |  |
@@ -707,4 +709,4 @@ Logs and help page (or **Report** on the bar after a game), and pick Works or Br
 GitHub account is needed. A report counts here about a day later.
 With a GitHub account you can also use the [report form](https://github.com/Coodsz/Coodsz-Coop-and-Friends/issues/new?template=mod-compat.yml).
 
-639 mods.
+641 mods.
